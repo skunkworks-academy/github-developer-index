@@ -10,6 +10,7 @@ on:
       - '.github/workflows/pages.yml'
       - 'scripts/build-seo.mjs'
       - 'scripts/indexnow.mjs'
+      - 'scripts/validate-seo.mjs'
   workflow_run:
     workflows:
       - 'Refresh GitHub Developer Index'
@@ -48,7 +49,9 @@ jobs:
       - name: Generate static SEO pages and sitemap
         run: node scripts/build-seo.mjs
       - name: Validate generated site
-        run: npm run validate
+        run: |
+          npm run validate
+          node scripts/validate-seo.mjs
       - name: Publish optional IndexNow ownership key
         env:
           INDEXNOW_KEY: ${{ vars.INDEXNOW_KEY }}
