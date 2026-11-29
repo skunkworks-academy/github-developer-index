@@ -8,6 +8,8 @@ on:
     paths:
       - 'public/**'
       - '.github/workflows/pages.yml'
+      - 'scripts/build-seo.mjs'
+      - 'scripts/indexnow.mjs'
   workflow_run:
     workflows:
       - 'Refresh GitHub Developer Index'
@@ -40,6 +42,21 @@ jobs:
         with:
           ref: main
 
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Generate static SEO pages and sitemap
+        run: node scripts/build-seo.mjs
+      - name: Validate generated site
+        run: npm run validate
+      - name: Publish optional IndexNow ownership key
+        env:
+          INDEXNOW_KEY: ${{ vars.INDEXNOW_KEY }}
+        run: |
+          if [ -n "$INDEXNOW_KEY" ]; then
+            [[ "$INDEXNOW_KEY" =~ ^[a-zA-Z0-9-]{8,128}$ ]] || exit 1
+            printf '%s' "$INDEXNOW_KEY" > "public/$INDEXNOW_KEY.txt"
+          fi
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
@@ -55,3 +72,9 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Notify IndexNow after deployment
+        if: success()
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: ${{ vars.INDEXNOW_KEY }}
+        run: node scripts/indexnow.mjs
