@@ -11,7 +11,7 @@
   <meta name="application-name" content="Skunkworks Academy GitHub Developer Index">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#03033A">
 
   <link rel="canonical" href="https://github.skunkworksacademy.com/">
@@ -78,6 +78,8 @@
 
   <!-- Canonical Academy page contract: shared mobile controls + favicon/contrast rules. -->
   <link rel="stylesheet" href="https://www.skunkworksacademy.com/assets/academy-page-contract.css?v=2026.08.26.1" data-skunkworks-page-contract="css">
+  <link rel="stylesheet" href="assets/sk-tokens.css">
+  <link rel="stylesheet" href="assets/sk-components.css">
   <link rel="stylesheet" href="assets/styles.css">
   <script src="https://skunkworksacademy.com/assets/academy-navigation.js?v=2026.08.25.2&rev=2026.08.25.2" defer data-skunkworks-global-nav="canonical"></script>
   <script src="assets/app.js" defer></script>
@@ -91,41 +93,42 @@
         <h1>GitHub Developer Index</h1>
         <p class="lede">Discover and compare GitHub developers by country, year, contribution activity and independent ranking metrics generated directly from public GitHub API data.</p>
         <div class="hero-actions" aria-label="Primary actions">
-          <a class="button primary" href="#leaderboard">Explore rankings</a>
-          <a class="button" href="https://www.skunkworksacademy.com/courses" target="_blank" rel="noopener noreferrer">Explore Academy courses</a>
-          <a class="button" href="https://www.linkedin.com/company/skunkworksacademy/" target="_blank" rel="noopener noreferrer">Follow on LinkedIn</a>
+          <a class="sk-button" href="#leaderboard">Explore rankings</a>
+          <a class="sk-button secondary" href="https://www.skunkworksacademy.com/courses" target="_blank" rel="noopener noreferrer">Explore Academy courses</a>
+          <a class="sk-button secondary" href="https://www.linkedin.com/company/skunkworksacademy/" target="_blank" rel="noopener noreferrer">Follow on LinkedIn</a>
         </div>
       </div>
-      <a class="repo-link" href="https://github.com/skunkworks-academy/github-developer-index" target="_blank" rel="noopener noreferrer">Methodology & source ↗</a>
+      <a class="repo-link sk-button secondary" href="https://github.com/skunkworks-academy/github-developer-index" target="_blank" rel="noopener noreferrer">Methodology & source ↗</a>
     </header>
 
+    <h2 class="section-heading">Explore rankings</h2>
     <section class="controls" id="leaderboard" aria-label="Leaderboard controls">
       <label class="swa-field" data-sk-component="field">
         <span>Country</span>
-        <select id="country" aria-label="Country" disabled><option>Loading…</option></select>
+        <select class="sk-input" id="country" aria-label="Country" disabled><option>Loading…</option></select>
       </label>
       <label class="swa-field" data-sk-component="field">
         <span>Year / period</span>
-        <select id="period" aria-label="Year or period" disabled>
+        <select class="sk-input" id="period" aria-label="Year or period" disabled>
           <option value="rolling">Rolling 365 days</option>
         </select>
       </label>
       <label class="swa-field" data-sk-component="field">
         <span>Rank by</span>
-        <select id="metric" aria-label="Rank by metric">
+        <select class="sk-input" id="metric" aria-label="Rank by metric">
           <option value="overall">Developer Index</option>
         </select>
       </label>
       <label class="swa-field" data-sk-component="field">
         <span>Contributor activity</span>
-        <select id="activity-filter" aria-label="Contributor activity">
+        <select class="sk-input" id="activity-filter" aria-label="Contributor activity">
           <option value="all">All developers</option>
           <option value="active">Active Contributors</option>
         </select>
       </label>
       <label class="swa-field" data-sk-component="field">
         <span>Search</span>
-        <input id="search" type="search" placeholder="Name, username, company…" autocomplete="off" aria-label="Search developers">
+        <input class="sk-input" id="search" type="search" placeholder="Name, username, company…" autocomplete="off" aria-label="Search developers">
       </label>
     </section>
 
@@ -142,10 +145,11 @@
       <span id="status-text">Loading leaderboard…</span>
     </div>
 
+    <h2 class="section-heading">Developer leaderboard</h2>
     <section class="board" aria-label="Developer leaderboard">
       <div class="empty" id="empty" hidden></div>
       <div class="table-wrap">
-        <table>
+        <table class="sk-table">
           <thead>
             <tr>
               <th>Rank</th>
@@ -164,6 +168,7 @@
       <div class="cards" id="cards"></div>
     </section>
 
+    <h2 class="section-heading">About the index</h2>
     <section class="methodology-disclaimer" aria-label="Methodology disclaimer">
       <p><strong>Independent methodology.</strong> This is not an official GitHub leaderboard. Rankings are generated by Skunkworks Academy from public GitHub API data. Location values are user-supplied and normalized heuristically; repository impact currently samples up to 100 public repositories per developer. Calendar-year filtering applies to contribution activity; stars, followers and the Developer Index are current snapshot/rolling-index values rather than reconstructed historical values. “Active Contributors” means developers with at least one GitHub contribution in the selected rolling or calendar-year period.</p>
     </section>
