@@ -149,10 +149,12 @@
 
     activityFiltered.sort((a, b) => metricValue(b) - metricValue(a) || a.rank - b.rank);
 
+    // Rank after activity and metric selection, before text search.
+    const ranked = activityFiltered.map((developer, index) => ({ developer, position: index + 1 }));
     const query = state.query.trim().toLowerCase();
-    if (!query) return activityFiltered;
+    if (!query) return ranked;
 
-    return activityFiltered.filter((developer) => [
+    return ranked.filter(({ developer }) => [
       developer.login,
       developer.name,
       developer.company,
@@ -209,13 +211,13 @@
 
   function renderTable(developers) {
     els.rows.replaceChildren();
-    for (const [index, developer] of developers.entries()) {
+    for (const { developer, position } of developers) {
       const activity = selectedActivity(developer);
       const row = document.createElement('tr');
       const rank = document.createElement('td');
       rank.className = 'rank';
-      rank.dataset.rank = String(index + 1);
-      rank.textContent = String(index + 1);
+      rank.dataset.rank = String(position);
+      rank.textContent = String(position);
       const identity = document.createElement('td');
       identity.append(developerIdentity(developer));
       const score = document.createElement('td');
@@ -237,9 +239,24 @@
     }
   }
 
+  function selectedMetricLabel() {
+    const labels = {
+      overall: 'Current Index',
+      contributions: 'Contributions',
+      stars: 'Current Stars',
+      followers: 'Current Followers',
+      commits: 'Commits',
+      issues: 'Issues',
+      pullRequests: 'Pull requests',
+      reviews: 'Reviews'
+    };
+    if (['overall', 'stars', 'followers'].includes(state.metric)) return labels[state.metric];
+    return `${labels[state.metric] ?? 'Contributions'} · ${periodLabel()}`;
+  }
+
   function renderCards(developers) {
     els.cards.replaceChildren();
-    for (const [index, developer] of developers.entries()) {
+    for (const { developer, position } of developers) {
       const activity = selectedActivity(developer);
       const card = document.createElement('article');
       card.className = 'card';
@@ -247,17 +264,24 @@
       head.className = 'card-head';
       const rank = document.createElement('div');
       rank.className = 'card-rank rank';
-      rank.dataset.rank = String(index + 1);
-      rank.textContent = `#${index + 1}`;
+      rank.dataset.rank = String(position);
+      rank.textContent = `#${position}`;
       head.append(rank, developerIdentity(developer));
 
       const metricsGrid = document.createElement('div');
       metricsGrid.className = 'card-metrics';
+      const selectedLabel = selectedMetricLabel();
+      const selectedValue = state.metric === 'overall'
+        ? Number(developer.scores?.overall ?? 0).toFixed(2)
+        : fmt.format(metricValue(developer));
       const items = [
-        ['Current Index', Number(developer.scores?.overall ?? 0).toFixed(2)],
-        [`Contributions · ${periodLabel()}`, fmt.format(activity.contributions)],
-        ['Current Stars', fmt.format(Number(developer.metrics?.starsReceived ?? 0))],
-        ['Current Followers', fmt.format(Number(developer.metrics?.followers ?? 0))]
+        [selectedLabel, selectedValue],
+        ...[
+          ['Current Index', Number(developer.scores?.overall ?? 0).toFixed(2)],
+          [`Contributions · ${periodLabel()}`, fmt.format(activity.contributions)],
+          ['Current Stars', fmt.format(Number(developer.metrics?.starsReceived ?? 0))],
+          ['Current Followers', fmt.format(Number(developer.metrics?.followers ?? 0))]
+        ].filter(([label]) => label !== selectedLabel)
       ];
       for (const [label, value] of items) {
         const item = document.createElement('div');
