@@ -1,0 +1,1 @@
+module.exports={ci:{collect:{staticDistDir:'./public',url:['http://localhost/index.html','http://localhost/countries/za/index.html'],numberOfRuns:1},assert:{assertions:{'categories:seo':['error',{minScore:0.9}],'categories:accessibility':['warn',{minScore:0.9}],'categories:performance':['warn',{minScore:0.8}]}},upload:{target:'filesystem',outputDir:'./lighthouse-results'}}};
