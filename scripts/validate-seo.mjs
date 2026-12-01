@@ -6,10 +6,16 @@ const manifest=JSON.parse(await readFile('public/seo-manifest.json','utf8'));
 const expected=registry.filter(c=>c.status==='live'&&c.developersIndexed>0);
 assert.equal(manifest.length,expected.length+1);
 assert.equal(new Set(manifest.map(p=>p.url)).size,manifest.length);
+assert.deepEqual(manifest.map(p=>p.url).sort(),[origin+'/',...expected.map(c=>origin+'/countries/'+c.code.toLowerCase()+'/')].sort());
 const sitemap=await readFile('public/sitemap.xml','utf8');
 const home=await readFile('public/index.html','utf8');
 assert.equal((sitemap.match(/<loc>/g)||[]).length,manifest.length);
-for(const entry of manifest) assert.ok(sitemap.includes('<loc>'+entry.url+'</loc>'));
+// Validate the exact entry format emitted by build-seo.mjs.
+const entries=[...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*(?:<lastmod>([^<]+)<\/lastmod>\s*)?<\/url>/g)];
+assert.equal(entries.length,manifest.length);
+assert.deepEqual(entries.map(e=>e[1]).sort(),manifest.map(p=>p.url).sort());
+const dates=new Map(entries.map(e=>[e[1],e[2]]));
+assert.equal(dates.get(origin+'/'),undefined);
 const folders=(await readdir('public/countries')).sort();
 assert.deepEqual(folders,expected.map(c=>c.code.toLowerCase()).sort());
 for(const c of expected){
@@ -19,7 +25,16 @@ for(const c of expected){
  const dataset=JSON.parse(await readFile('public/'+c.dataset,'utf8'));
  assert.ok(home.includes('href="'+path+'"'));
  assert.ok(html.includes('rel="canonical" href="'+url+'"'));
- assert.ok(html.includes('sk-tokens.css')&&html.includes('sk-components.css'));
+ // The generated head uses quoted attributes; ignore comments and raw/inert content.
+ const active=html.replace(/<!--[\s\S]*?-->/g,'').replace(/<(script|style|template|title|noscript)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,'');
+ const head=active.match(/<head\b[^>]*>([\s\S]*?)<\/head\s*>/i)?.[1]??'';
+ const styles=new Set();
+ for(const tag of head.matchAll(/<[a-z][\w:-]*\b(?:"[^"]*"|'[^']*'|[^'"<>])*>/gi)){
+  if(!/^<link\b/i.test(tag[0]))continue;
+  const attrs=new Map([...tag[0].matchAll(/\s+([^\s=/>]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+)))?/g)].map(m=>[m[1].toLowerCase(),m[2]??m[3]??m[4]??'']));
+  if(attrs.get('rel')?.toLowerCase().split(/\s+/).includes('stylesheet')&&attrs.has('href')&&!attrs.has('disabled'))styles.add(new URL(attrs.get('href'),url).href);
+ }
+ for(const asset of ['sk-tokens.css','sk-components.css'])assert.ok(styles.has(origin+'/assets/'+asset),'Missing active brand stylesheet: '+asset);
  const ld=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
  assert.equal(ld['@context'],'https://schema.org');
  assert.equal(ld['@type'],'Dataset');
@@ -28,6 +43,7 @@ for(const c of expected){
  assert.equal(ld.dateModified,dataset.generatedAt);
  assert.equal(ld.distribution.contentUrl,origin+'/'+c.dataset);
  assert.equal((html.match(/<tbody>[\s\S]*?<\/tbody>/)[0].match(/<tr>/g)||[]).length,Math.min(20,dataset.developers.length));
+ assert.equal(dates.get(url),new Date(dataset.generatedAt).toISOString());
  assert.equal(manifest.find(p=>p.url===url).date,dataset.generatedAt);
 }
 console.log('SEO validated: '+expected.length+' country pages, '+manifest.length+' unique sitemap URLs, dataset schema and brand assets');
