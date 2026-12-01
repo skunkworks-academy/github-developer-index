@@ -15,6 +15,7 @@ jobs:
       - run: npm test
       - run: node scripts/build-seo.mjs
       - run: npm run validate
+      - run: node scripts/validate-seo.mjs
       - run: npx --yes @lhci/cli@0.15.1 autorun
       - uses: actions/upload-artifact@v4
         if: always()

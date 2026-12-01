@@ -1,0 +1,33 @@
+import {readFile,readdir} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const origin='https://github.skunkworksacademy.com';
+const registry=JSON.parse(await readFile('public/data/countries.json','utf8'));
+const manifest=JSON.parse(await readFile('public/seo-manifest.json','utf8'));
+const expected=registry.filter(c=>c.status==='live'&&c.developersIndexed>0);
+assert.equal(manifest.length,expected.length+1);
+assert.equal(new Set(manifest.map(p=>p.url)).size,manifest.length);
+const sitemap=await readFile('public/sitemap.xml','utf8');
+const home=await readFile('public/index.html','utf8');
+assert.equal((sitemap.match(/<loc>/g)||[]).length,manifest.length);
+for(const entry of manifest) assert.ok(sitemap.includes('<loc>'+entry.url+'</loc>'));
+const folders=(await readdir('public/countries')).sort();
+assert.deepEqual(folders,expected.map(c=>c.code.toLowerCase()).sort());
+for(const c of expected){
+ const path='countries/'+c.code.toLowerCase()+'/';
+ const html=await readFile('public/'+path+'index.html','utf8');
+ const url=origin+'/'+path;
+ const dataset=JSON.parse(await readFile('public/'+c.dataset,'utf8'));
+ assert.ok(home.includes('href="'+path+'"'));
+ assert.ok(html.includes('rel="canonical" href="'+url+'"'));
+ assert.ok(html.includes('sk-tokens.css')&&html.includes('sk-components.css'));
+ const ld=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+ assert.equal(ld['@context'],'https://schema.org');
+ assert.equal(ld['@type'],'Dataset');
+ assert.equal(ld.url,url);
+ assert.equal(ld.spatialCoverage.name,c.name);
+ assert.equal(ld.dateModified,dataset.generatedAt);
+ assert.equal(ld.distribution.contentUrl,origin+'/'+c.dataset);
+ assert.equal((html.match(/<tbody>[\s\S]*?<\/tbody>/)[0].match(/<tr>/g)||[]).length,Math.min(20,dataset.developers.length));
+ assert.equal(manifest.find(p=>p.url===url).date,dataset.generatedAt);
+}
+console.log('SEO validated: '+expected.length+' country pages, '+manifest.length+' unique sitemap URLs, dataset schema and brand assets');

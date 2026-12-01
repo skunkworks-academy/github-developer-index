@@ -1,1 +1,15 @@
-:root{color-scheme:light dark;font-family:Inter,system-ui,sans-serif;background:#fff;color:#111}body{margin:0}main{max-width:72rem;margin:auto;padding:clamp(1rem,4vw,3rem)}h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.1}a{color:#005fcc}a:focus-visible{outline:3px solid currentColor;outline-offset:3px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:1rem;border-bottom:1px solid #aaa}caption{text-align:left;font-weight:600;padding:1rem 0}@media(prefers-color-scheme:dark){:root{background:#111;color:#f5f5f5}a{color:#91caff}}
+/* Page adapter for canonical Skunkworks tokens and components. */
+* { box-sizing: border-box; }
+body { margin:0; background:var(--sk-bg); color:var(--sk-text); font:16px/1.6 var(--sk-font); }
+.country-shell { max-width:72rem; margin:auto; padding:clamp(16px,4vw,48px); }
+.country-shell a:not(.sk-button) { color:var(--sk-focus); }
+.country-shell h1 { font-size:clamp(2rem,5vw,3.5rem); line-height:1.1; overflow-wrap:anywhere; margin:var(--sk-space-6) 0; }
+.country-shell header { border-top:4px solid var(--sk-group-ink-navy); padding-top:var(--sk-space-4); }
+.country-shell .sk-table-wrap { border:1px solid var(--sk-border); border-radius:var(--sk-radius); margin:var(--sk-space-6) 0; }
+.country-shell .sk-table { min-width:280px; font-variant-numeric:tabular-nums; }
+.country-shell caption { padding:var(--sk-space-4); }
+.country-shell td { overflow-wrap:anywhere; }
+.country-shell .sk-notice { margin:var(--sk-space-4) 0; }
+.country-shell .sk-button { margin:var(--sk-space-2) var(--sk-space-2) var(--sk-space-2) 0; }
+@media(max-width:400px){ .country-shell .sk-table th,.country-shell .sk-table td{padding:8px;} }
+@media(prefers-reduced-motion:reduce){ .country-shell * { transition:none!important; animation:none!important; } }
