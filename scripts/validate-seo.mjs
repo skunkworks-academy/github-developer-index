@@ -1,5 +1,6 @@
 import {readFile,readdir} from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import {parse} from 'parse5';
 const origin='https://github.skunkworksacademy.com';
 const registry=JSON.parse(await readFile('public/data/countries.json','utf8'));
 const manifest=JSON.parse(await readFile('public/seo-manifest.json','utf8'));
@@ -25,14 +26,17 @@ for(const c of expected){
  const dataset=JSON.parse(await readFile('public/'+c.dataset,'utf8'));
  assert.ok(home.includes('href="'+path+'"'));
  assert.ok(html.includes('rel="canonical" href="'+url+'"'));
- // The generated head uses quoted attributes; ignore comments and raw/inert content.
- const active=html.replace(/<!--[\s\S]*?-->/g,'').replace(/<(script|style|template|title|noscript)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,'');
- const head=active.match(/<head\b[^>]*>([\s\S]*?)<\/head\s*>/i)?.[1]??'';
+ // Parse the original HTML without deleting text that could create new markup.
+ // Only direct head children can supply the generated page's active brand links.
+ const document=parse(html);
+ const head=document.childNodes.find(node=>node.tagName==='html')?.childNodes.find(node=>node.tagName==='head');
  const styles=new Set();
- for(const tag of head.matchAll(/<[a-z][\w:-]*\b(?:"[^"]*"|'[^']*'|[^'"<>])*>/gi)){
-  if(!/^<link\b/i.test(tag[0]))continue;
-  const attrs=new Map([...tag[0].matchAll(/\s+([^\s=/>]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+)))?/g)].map(m=>[m[1].toLowerCase(),m[2]??m[3]??m[4]??'']));
-  if(attrs.get('rel')?.toLowerCase().split(/\s+/).includes('stylesheet')&&attrs.has('href')&&!attrs.has('disabled'))styles.add(new URL(attrs.get('href'),url).href);
+ for(const node of head?.childNodes??[]){
+  if(node.tagName!=='link')continue;
+  const attrs=new Map(node.attrs.map(({name,value})=>[name,value]));
+  const rel=(attrs.get('rel')??'').toLowerCase().split(/\s+/);
+  const media=(attrs.get('media')??'').trim().toLowerCase();
+  if(rel.includes('stylesheet')&&!rel.includes('alternate')&&attrs.has('href')&&!attrs.has('disabled')&&(media===''||media==='all'))styles.add(new URL(attrs.get('href'),url).href);
  }
  for(const asset of ['sk-tokens.css','sk-components.css'])assert.ok(styles.has(origin+'/assets/'+asset),'Missing active brand stylesheet: '+asset);
  const ld=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);

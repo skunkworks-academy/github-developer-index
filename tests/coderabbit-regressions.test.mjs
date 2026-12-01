@@ -38,3 +38,32 @@ test('valid generated-format SEO fixture passes',t=>{const f=fixture(t);const r=
 test('rejects matching but incorrect homepage URL in manifest and sitemap',t=>{const f=fixture(t);f.manifest[0].url=site+'missing/';f.write('seo-manifest.json',f.manifest);f.write('sitemap.xml',f.sitemap.replace(`<loc>${site}</loc>`,`<loc>${site}missing/</loc>`));assert.notEqual(f.validate().status,0);});
 test('rejects incorrect, missing, malformed country dates and homepage lastmod',t=>{const f=fixture(t);for(const xml of [f.sitemap.replace(date,'2026-11-28T10:00:00.000Z'),f.sitemap.replace(`<lastmod>${date}</lastmod>`,''),f.sitemap.replace(date,'2026-02-30'),f.sitemap.replace(`<loc>${site}</loc>`,`<loc>${site}</loc><lastmod>${date}</lastmod>`)]){f.write('sitemap.xml',xml);assert.notEqual(f.validate().status,0);}});
 test('rejects commented, wrong-origin, and non-stylesheet brand links',t=>{const f=fixture(t);for(const links of [`<!--${f.links}-->`,f.links.replaceAll('../../assets/','https://example.test/assets/'),f.links.replaceAll('stylesheet','preload')]){f.write('countries/za/index.html',f.html.replace(f.links,links));assert.notEqual(f.validate().status,0);}});
+test('rejects alternate, disabled and non-screen brand stylesheets',t=>{
+ const f=fixture(t);
+ for(const attributes of ['rel="alternate stylesheet" title="Optional brand"','rel="STYLESHEET ALTERNATE" title="Optional brand"','rel="stylesheet" disabled','rel="stylesheet" media="print"','rel="stylesheet" media="screen and (min-width: 10000px)"']){
+  const links=f.links.replaceAll('rel="stylesheet"',attributes);
+  f.write('countries/za/index.html',f.html.replace(f.links,links));
+  assert.notEqual(f.validate().status,0,attributes);
+ }
+});
+test('accepts normal enabled brand links with empty or all media',t=>{
+ const f=fixture(t);
+ for(const attributes of ['rel="stylesheet"','rel="stylesheet" media=""','rel="stylesheet" media="  ALL  "']){
+  f.write('countries/za/index.html',f.html.replace(f.links,f.links.replaceAll('rel="stylesheet"',attributes)));
+  const r=f.validate();assert.equal(r.status,0,r.stderr);
+ }
+});
+test('does not count brand links hidden by HTML parsing contexts',t=>{
+ const f=fixture(t);
+ for(const links of [
+  `<script>${f.links}</script>`,
+  `<style>${f.links}</style>`,
+  `<noscript>${f.links}</noscript>`,
+  `<template><template></template>${f.links}</template>`,
+  `<script><!--<script></script>${f.links}</script>`,
+  `<<!--discard-->!-->${f.links}-->`
+ ]){
+  f.write('countries/za/index.html',f.html.replace(f.links,links));
+  assert.notEqual(f.validate().status,0,links);
+ }
+});
