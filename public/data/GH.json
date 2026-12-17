@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T02:57:53.354Z",
+  "generatedAt": "2026-12-17T12:56:42.487Z",
   "source": {
     "provider": "GitHub",
     "api": "GraphQL",
@@ -21,7 +21,7 @@
     {
       "year": 2026,
       "from": "2026-01-01T00:00:00.000Z",
-      "to": "2026-12-03T02:57:53.354Z",
+      "to": "2026-12-17T12:56:42.487Z",
       "complete": false
     },
     {
@@ -72,11 +72,179 @@
     "acceptedCandidates": 30,
     "rejectedCandidates": 0,
     "window": {
-      "from": "2025-12-03T02:57:53.354Z",
-      "to": "2026-12-03T02:57:53.354Z"
+      "from": "2025-12-17T12:56:42.487Z",
+      "to": "2026-12-17T12:56:42.487Z"
     }
   },
   "developers": [
+    {
+      "login": "0x15BA88FF",
+      "name": "Cyan.dev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/86390213?u=5b38c7cf688f39ad2d4aa166b9a992bac44f6f1a&v=4",
+      "profileUrl": "https://github.com/0x15BA88FF",
+      "bio": "building software, taking advantage of the data I can get my hands on 📱.. code to find n' solve problems 🐱‍💻",
+      "company": "@kyprware",
+      "accountCreatedAt": "2021-06-24T01:46:00Z",
+      "location": {
+        "raw": "Ghana",
+        "accepted": true,
+        "countryCode": "GH",
+        "country": "Ghana",
+        "city": null,
+        "region": null,
+        "confidence": 1,
+        "reason": "explicit-country"
+      },
+      "metrics": {
+        "followers": 337,
+        "contributions365d": 184036,
+        "commits365d": 183455,
+        "issues365d": 9,
+        "pullRequests365d": 147,
+        "reviews365d": 0,
+        "restrictedContributions365d": 398,
+        "publicRepositories": 87,
+        "repositoriesSampled": 87,
+        "repoStatsTruncated": false,
+        "starsReceived": 153,
+        "forksReceived": 15,
+        "archivedRepositoriesSampled": 6
+      },
+      "metricsByYear": {
+        "2022": {
+          "contributions": 643,
+          "commits": 623,
+          "issues": 5,
+          "pullRequests": 3,
+          "reviews": 0,
+          "restrictedContributions": 1
+        },
+        "2023": {
+          "contributions": 841,
+          "commits": 825,
+          "issues": 0,
+          "pullRequests": 13,
+          "reviews": 0,
+          "restrictedContributions": 1
+        },
+        "2024": {
+          "contributions": 25441,
+          "commits": 25383,
+          "issues": 2,
+          "pullRequests": 11,
+          "reviews": 0,
+          "restrictedContributions": 28
+        },
+        "2025": {
+          "contributions": 999,
+          "commits": 886,
+          "issues": 6,
+          "pullRequests": 3,
+          "reviews": 1,
+          "restrictedContributions": 63
+        },
+        "2026": {
+          "contributions": 184005,
+          "commits": 183424,
+          "issues": 9,
+          "pullRequests": 147,
+          "reviews": 0,
+          "restrictedContributions": 398
+        }
+      },
+      "scores": {
+        "overall": 86.84,
+        "activity": 100,
+        "impact": 66.26,
+        "community": 79.1,
+        "collaboration": 89.39
+      },
+      "rank": 1
+    },
+    {
+      "login": "iamEtornam",
+      "name": "Bright Etornam Sunu ",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19475061?u=ae41562ca1843feed9379330a6c0052d02e00138&v=4",
+      "profileUrl": "https://github.com/iamEtornam",
+      "bio": "Google Developer Expert. Mobile & Backend Engineering. AI Research. Building cool stuff in Dart & Flutter. ",
+      "company": null,
+      "accountCreatedAt": "2016-05-19T16:09:45Z",
+      "location": {
+        "raw": "Accra, Ghana",
+        "accepted": true,
+        "countryCode": "GH",
+        "country": "Ghana",
+        "city": "Accra",
+        "region": null,
+        "confidence": 1,
+        "reason": "explicit-country"
+      },
+      "metrics": {
+        "followers": 626,
+        "contributions365d": 9442,
+        "commits365d": 270,
+        "issues365d": 4,
+        "pullRequests365d": 48,
+        "reviews365d": 0,
+        "restrictedContributions365d": 9091,
+        "publicRepositories": 196,
+        "repositoriesSampled": 100,
+        "repoStatsTruncated": true,
+        "starsReceived": 1022,
+        "forksReceived": 325,
+        "archivedRepositoriesSampled": 2
+      },
+      "metricsByYear": {
+        "2022": {
+          "contributions": 3658,
+          "commits": 70,
+          "issues": 3,
+          "pullRequests": 2,
+          "reviews": 0,
+          "restrictedContributions": 3570
+        },
+        "2023": {
+          "contributions": 1693,
+          "commits": 175,
+          "issues": 0,
+          "pullRequests": 4,
+          "reviews": 2,
+          "restrictedContributions": 1497
+        },
+        "2024": {
+          "contributions": 3751,
+          "commits": 159,
+          "issues": 1,
+          "pullRequests": 9,
+          "reviews": 0,
+          "restrictedContributions": 3550
+        },
+        "2025": {
+          "contributions": 3240,
+          "commits": 72,
+          "issues": 1,
+          "pullRequests": 10,
+          "reviews": 1,
+          "restrictedContributions": 3138
+        },
+        "2026": {
+          "contributions": 9276,
+          "commits": 263,
+          "issues": 4,
+          "pullRequests": 48,
+          "reviews": 0,
+          "restrictedContributions": 8932
+        }
+      },
+      "scores": {
+        "overall": 81.16,
+        "activity": 75.5,
+        "impact": 94.3,
+        "community": 87.49,
+        "collaboration": 69.91
+      },
+      "rank": 2
+    },
     {
       "login": "qbentil",
       "name": "Bentil Shadrack",
@@ -96,13 +264,13 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 460,
-        "contributions365d": 16418,
+        "followers": 463,
+        "contributions365d": 19197,
         "commits365d": 164,
         "issues365d": 0,
-        "pullRequests365d": 84,
+        "pullRequests365d": 85,
         "reviews365d": 0,
-        "restrictedContributions365d": 16166,
+        "restrictedContributions365d": 18944,
         "publicRepositories": 95,
         "repositoriesSampled": 95,
         "repoStatsTruncated": false,
@@ -144,106 +312,22 @@
           "restrictedContributions": 4135
         },
         "2026": {
-          "contributions": 16009,
+          "contributions": 19043,
           "commits": 162,
           "issues": 0,
-          "pullRequests": 84,
+          "pullRequests": 85,
           "reviews": 0,
-          "restrictedContributions": 15760
+          "restrictedContributions": 18793
         }
       },
       "scores": {
-        "overall": 87.71,
-        "activity": 96.37,
-        "impact": 80.18,
-        "community": 83.33,
-        "collaboration": 78.69
+        "overall": 81.03,
+        "activity": 81.35,
+        "impact": 80.12,
+        "community": 83.4,
+        "collaboration": 79.2
       },
-      "rank": 1
-    },
-    {
-      "login": "iamEtornam",
-      "name": "Bright Etornam Sunu ",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/19475061?u=ae41562ca1843feed9379330a6c0052d02e00138&v=4",
-      "profileUrl": "https://github.com/iamEtornam",
-      "bio": "Google Developer Expert. Mobile & Backend Engineering. AI Research. Building cool stuff in Dart & Flutter. ",
-      "company": null,
-      "accountCreatedAt": "2016-05-19T16:09:45Z",
-      "location": {
-        "raw": "Accra, Ghana",
-        "accepted": true,
-        "countryCode": "GH",
-        "country": "Ghana",
-        "city": "Accra",
-        "region": null,
-        "confidence": 1,
-        "reason": "explicit-country"
-      },
-      "metrics": {
-        "followers": 627,
-        "contributions365d": 8789,
-        "commits365d": 269,
-        "issues365d": 4,
-        "pullRequests365d": 47,
-        "reviews365d": 0,
-        "restrictedContributions365d": 8441,
-        "publicRepositories": 195,
-        "repositoriesSampled": 100,
-        "repoStatsTruncated": true,
-        "starsReceived": 1019,
-        "forksReceived": 325,
-        "archivedRepositoriesSampled": 2
-      },
-      "metricsByYear": {
-        "2022": {
-          "contributions": 3658,
-          "commits": 70,
-          "issues": 3,
-          "pullRequests": 2,
-          "reviews": 0,
-          "restrictedContributions": 3570
-        },
-        "2023": {
-          "contributions": 1693,
-          "commits": 175,
-          "issues": 0,
-          "pullRequests": 4,
-          "reviews": 2,
-          "restrictedContributions": 1497
-        },
-        "2024": {
-          "contributions": 3751,
-          "commits": 159,
-          "issues": 1,
-          "pullRequests": 9,
-          "reviews": 0,
-          "restrictedContributions": 3550
-        },
-        "2025": {
-          "contributions": 3240,
-          "commits": 72,
-          "issues": 1,
-          "pullRequests": 10,
-          "reviews": 1,
-          "restrictedContributions": 3138
-        },
-        "2026": {
-          "contributions": 8541,
-          "commits": 262,
-          "issues": 4,
-          "pullRequests": 47,
-          "reviews": 0,
-          "restrictedContributions": 8200
-        }
-      },
-      "scores": {
-        "overall": 87.68,
-        "activity": 90.17,
-        "impact": 94.34,
-        "community": 87.53,
-        "collaboration": 69.3
-      },
-      "rank": 2
+      "rank": 3
     },
     {
       "login": "sedegah",
@@ -264,18 +348,18 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 304,
-        "contributions365d": 23666,
-        "commits365d": 20463,
+        "followers": 309,
+        "contributions365d": 22691,
+        "commits365d": 20002,
         "issues365d": 0,
-        "pullRequests365d": 49,
+        "pullRequests365d": 51,
         "reviews365d": 6,
-        "restrictedContributions365d": 3109,
-        "publicRepositories": 96,
-        "repositoriesSampled": 96,
+        "restrictedContributions365d": 2591,
+        "publicRepositories": 98,
+        "repositoriesSampled": 98,
         "repoStatsTruncated": false,
-        "starsReceived": 276,
-        "forksReceived": 14,
+        "starsReceived": 277,
+        "forksReceived": 15,
         "archivedRepositoriesSampled": 0
       },
       "metricsByYear": {
@@ -312,22 +396,22 @@
           "restrictedContributions": 13243
         },
         "2026": {
-          "contributions": 20054,
-          "commits": 18293,
+          "contributions": 20522,
+          "commits": 18663,
           "issues": 0,
-          "pullRequests": 49,
+          "pullRequests": 51,
           "reviews": 6,
-          "restrictedContributions": 1667
+          "restrictedContributions": 1761
         }
       },
       "scores": {
-        "overall": 85.67,
-        "activity": 100,
-        "impact": 72.73,
-        "community": 77.71,
-        "collaboration": 72.23
+        "overall": 78.08,
+        "activity": 82.73,
+        "impact": 72.8,
+        "community": 77.92,
+        "collaboration": 73.09
       },
-      "rank": 3
+      "rank": 4
     },
     {
       "login": "Mmabiaa",
@@ -348,13 +432,13 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 327,
-        "contributions365d": 6995,
-        "commits365d": 1325,
+        "followers": 326,
+        "contributions365d": 6748,
+        "commits365d": 1236,
         "issues365d": 24,
-        "pullRequests365d": 264,
+        "pullRequests365d": 258,
         "reviews365d": 4,
-        "restrictedContributions365d": 5359,
+        "restrictedContributions365d": 5207,
         "publicRepositories": 59,
         "repositoriesSampled": 59,
         "repoStatsTruncated": false,
@@ -396,22 +480,22 @@
           "restrictedContributions": 2460
         },
         "2026": {
-          "contributions": 6508,
-          "commits": 1185,
+          "contributions": 6573,
+          "commits": 1190,
           "issues": 18,
-          "pullRequests": 242,
+          "pullRequests": 243,
           "reviews": 4,
-          "restrictedContributions": 5041
+          "restrictedContributions": 5100
         }
       },
       "scores": {
-        "overall": 84.36,
-        "activity": 87.9,
-        "impact": 72,
-        "community": 78.7,
+        "overall": 77.51,
+        "activity": 72.73,
+        "impact": 71.95,
+        "community": 78.65,
         "collaboration": 100
       },
-      "rank": 4
+      "rank": 5
     },
     {
       "login": "Burkifa23",
@@ -432,14 +516,14 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 430,
-        "contributions365d": 1901,
-        "commits365d": 1127,
+        "followers": 437,
+        "contributions365d": 2112,
+        "commits365d": 1071,
         "issues365d": 0,
-        "pullRequests365d": 62,
+        "pullRequests365d": 61,
         "reviews365d": 1,
-        "restrictedContributions365d": 647,
-        "publicRepositories": 117,
+        "restrictedContributions365d": 920,
+        "publicRepositories": 119,
         "repositoriesSampled": 100,
         "repoStatsTruncated": true,
         "starsReceived": 50,
@@ -480,22 +564,22 @@
           "restrictedContributions": 2262
         },
         "2026": {
-          "contributions": 1669,
-          "commits": 950,
+          "contributions": 1974,
+          "commits": 975,
           "issues": 0,
-          "pullRequests": 57,
+          "pullRequests": 58,
           "reviews": 1,
-          "restrictedContributions": 624
+          "restrictedContributions": 901
         }
       },
       "scores": {
-        "overall": 69.79,
-        "activity": 74.97,
-        "impact": 50.48,
-        "community": 82.41,
+        "overall": 64.49,
+        "activity": 63.15,
+        "impact": 50.44,
+        "community": 82.62,
         "collaboration": 73.81
       },
-      "rank": 5
+      "rank": 6
     },
     {
       "login": "ortonb110",
@@ -516,14 +600,14 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 1572,
-        "contributions365d": 4431,
-        "commits365d": 12,
+        "followers": 1574,
+        "contributions365d": 4864,
+        "commits365d": 11,
         "issues365d": 0,
         "pullRequests365d": 0,
         "reviews365d": 0,
-        "restrictedContributions365d": 4395,
-        "publicRepositories": 135,
+        "restrictedContributions365d": 4829,
+        "publicRepositories": 136,
         "repositoriesSampled": 100,
         "repoStatsTruncated": true,
         "starsReceived": 138,
@@ -564,22 +648,22 @@
           "restrictedContributions": 2449
         },
         "2026": {
-          "contributions": 4223,
+          "contributions": 4744,
           "commits": 9,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "restrictedContributions": 4191
+          "restrictedContributions": 4711
         }
       },
       "scores": {
-        "overall": 68.24,
-        "activity": 83.37,
-        "impact": 62.92,
+        "overall": 62.23,
+        "activity": 70.03,
+        "impact": 62.87,
         "community": 100,
         "collaboration": 0
       },
-      "rank": 6
+      "rank": 7
     },
     {
       "login": "eyedol",
@@ -601,12 +685,12 @@
       },
       "metrics": {
         "followers": 254,
-        "contributions365d": 1061,
+        "contributions365d": 1076,
         "commits365d": 4,
         "issues365d": 0,
         "pullRequests365d": 1,
         "reviews365d": 2,
-        "restrictedContributions365d": 1054,
+        "restrictedContributions365d": 1069,
         "publicRepositories": 74,
         "repositoriesSampled": 74,
         "repoStatsTruncated": false,
@@ -648,104 +732,20 @@
           "restrictedContributions": 519
         },
         "2026": {
-          "contributions": 1061,
+          "contributions": 1076,
           "commits": 4,
           "issues": 0,
           "pullRequests": 1,
           "reviews": 2,
-          "restrictedContributions": 1054
+          "restrictedContributions": 1069
         }
       },
       "scores": {
-        "overall": 65.86,
-        "activity": 69.18,
-        "impact": 76.64,
-        "community": 75.28,
-        "collaboration": 28.51
-      },
-      "rank": 7
-    },
-    {
-      "login": "Cedric-Raichand",
-      "name": "DZODZODZI  CEDRICK ",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/172207564?u=7c74b487f8a57739d95b2eb27d342cdb870bdf74&v=4",
-      "profileUrl": "https://github.com/Cedric-Raichand",
-      "bio": "Hi 👋   I'm Cedric, a Computer Science student at the University of Ghana. ",
-      "company": null,
-      "accountCreatedAt": "2024-06-09T17:43:49Z",
-      "location": {
-        "raw": "Ghana ",
-        "accepted": true,
-        "countryCode": "GH",
-        "country": "Ghana",
-        "city": null,
-        "region": null,
-        "confidence": 1,
-        "reason": "explicit-country"
-      },
-      "metrics": {
-        "followers": 339,
-        "contributions365d": 2141,
-        "commits365d": 1336,
-        "issues365d": 1,
-        "pullRequests365d": 36,
-        "reviews365d": 0,
-        "restrictedContributions365d": 725,
-        "publicRepositories": 48,
-        "repositoriesSampled": 48,
-        "repoStatsTruncated": false,
-        "starsReceived": 18,
-        "forksReceived": 1,
-        "archivedRepositoriesSampled": 0
-      },
-      "metricsByYear": {
-        "2022": {
-          "contributions": 0,
-          "commits": 0,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        },
-        "2023": {
-          "contributions": 0,
-          "commits": 0,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        },
-        "2024": {
-          "contributions": 3,
-          "commits": 1,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        },
-        "2025": {
-          "contributions": 453,
-          "commits": 143,
-          "issues": 0,
-          "pullRequests": 40,
-          "reviews": 0,
-          "restrictedContributions": 251
-        },
-        "2026": {
-          "contributions": 1882,
-          "commits": 1253,
-          "issues": 1,
-          "pullRequests": 6,
-          "reviews": 0,
-          "restrictedContributions": 594
-        }
-      },
-      "scores": {
-        "overall": 65.45,
-        "activity": 76.15,
-        "impact": 38.71,
-        "community": 79.19,
-        "collaboration": 64.2
+        "overall": 60.65,
+        "activity": 57.59,
+        "impact": 76.59,
+        "community": 75.27,
+        "collaboration": 28.62
       },
       "rank": 8
     },
@@ -768,13 +768,13 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 369,
-        "contributions365d": 2451,
+        "followers": 381,
+        "contributions365d": 2454,
         "commits365d": 2,
         "issues365d": 0,
         "pullRequests365d": 0,
         "reviews365d": 0,
-        "restrictedContributions365d": 2449,
+        "restrictedContributions365d": 2452,
         "publicRepositories": 41,
         "repositoriesSampled": 41,
         "repoStatsTruncated": false,
@@ -816,22 +816,190 @@
           "restrictedContributions": 1253
         },
         "2026": {
-          "contributions": 2445,
+          "contributions": 2450,
           "commits": 2,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "restrictedContributions": 2443
+          "restrictedContributions": 2448
         }
       },
       "scores": {
-        "overall": 63.76,
-        "activity": 77.49,
-        "impact": 67.36,
-        "community": 80.34,
+        "overall": 57.92,
+        "activity": 64.39,
+        "impact": 67.32,
+        "community": 80.76,
         "collaboration": 0
       },
       "rank": 9
+    },
+    {
+      "login": "blackmann",
+      "name": "Degreat",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5024388?u=d978ad4cea1b82af74723e66bac2cbfd9e491996&v=4",
+      "profileUrl": "https://github.com/blackmann",
+      "bio": "I can draw. I can't code. 😕",
+      "company": "GR",
+      "accountCreatedAt": "2013-07-16T17:50:12Z",
+      "location": {
+        "raw": "Ghana",
+        "accepted": true,
+        "countryCode": "GH",
+        "country": "Ghana",
+        "city": null,
+        "region": null,
+        "confidence": 1,
+        "reason": "explicit-country"
+      },
+      "metrics": {
+        "followers": 341,
+        "contributions365d": 197,
+        "commits365d": 187,
+        "issues365d": 1,
+        "pullRequests365d": 0,
+        "reviews365d": 0,
+        "restrictedContributions365d": 0,
+        "publicRepositories": 102,
+        "repositoriesSampled": 100,
+        "repoStatsTruncated": true,
+        "starsReceived": 1261,
+        "forksReceived": 679,
+        "archivedRepositoriesSampled": 2
+      },
+      "metricsByYear": {
+        "2022": {
+          "contributions": 257,
+          "commits": 222,
+          "issues": 4,
+          "pullRequests": 4,
+          "reviews": 5,
+          "restrictedContributions": 0
+        },
+        "2023": {
+          "contributions": 731,
+          "commits": 634,
+          "issues": 9,
+          "pullRequests": 41,
+          "reviews": 24,
+          "restrictedContributions": 0
+        },
+        "2024": {
+          "contributions": 488,
+          "commits": 424,
+          "issues": 6,
+          "pullRequests": 20,
+          "reviews": 31,
+          "restrictedContributions": 0
+        },
+        "2025": {
+          "contributions": 207,
+          "commits": 167,
+          "issues": 1,
+          "pullRequests": 4,
+          "reviews": 27,
+          "restrictedContributions": 0
+        },
+        "2026": {
+          "contributions": 196,
+          "commits": 186,
+          "issues": 1,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 0
+        }
+      },
+      "scores": {
+        "overall": 57.6,
+        "activity": 43.62,
+        "impact": 100,
+        "community": 79.26,
+        "collaboration": 7.21
+      },
+      "rank": 10
+    },
+    {
+      "login": "Cedric-Raichand",
+      "name": "DZODZODZI  CEDRICK ",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/172207564?u=7c74b487f8a57739d95b2eb27d342cdb870bdf74&v=4",
+      "profileUrl": "https://github.com/Cedric-Raichand",
+      "bio": "Hi 👋   I'm Cedric, a Computer Science student at the University of Ghana. ",
+      "company": null,
+      "accountCreatedAt": "2024-06-09T17:43:49Z",
+      "location": {
+        "raw": "Ghana ",
+        "accepted": true,
+        "countryCode": "GH",
+        "country": "Ghana",
+        "city": null,
+        "region": null,
+        "confidence": 1,
+        "reason": "explicit-country"
+      },
+      "metrics": {
+        "followers": 345,
+        "contributions365d": 2158,
+        "commits365d": 1293,
+        "issues365d": 1,
+        "pullRequests365d": 15,
+        "reviews365d": 0,
+        "restrictedContributions365d": 811,
+        "publicRepositories": 49,
+        "repositoriesSampled": 49,
+        "repoStatsTruncated": false,
+        "starsReceived": 18,
+        "forksReceived": 1,
+        "archivedRepositoriesSampled": 0
+      },
+      "metricsByYear": {
+        "2022": {
+          "contributions": 0,
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 0
+        },
+        "2023": {
+          "contributions": 0,
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 0
+        },
+        "2024": {
+          "contributions": 3,
+          "commits": 1,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 0
+        },
+        "2025": {
+          "contributions": 453,
+          "commits": 143,
+          "issues": 0,
+          "pullRequests": 40,
+          "reviews": 0,
+          "restrictedContributions": 251
+        },
+        "2026": {
+          "contributions": 2010,
+          "commits": 1231,
+          "issues": 1,
+          "pullRequests": 6,
+          "reviews": 0,
+          "restrictedContributions": 743
+        }
+      },
+      "scores": {
+        "overall": 57.56,
+        "activity": 63.33,
+        "impact": 38.68,
+        "community": 79.41,
+        "collaboration": 49.85
+      },
+      "rank": 11
     },
     {
       "login": "topboyasante",
@@ -863,7 +1031,7 @@
         "repositoriesSampled": 34,
         "repoStatsTruncated": false,
         "starsReceived": 97,
-        "forksReceived": 14,
+        "forksReceived": 13,
         "archivedRepositoriesSampled": 0
       },
       "metricsByYear": {
@@ -909,13 +1077,13 @@
         }
       },
       "scores": {
-        "overall": 61.63,
-        "activity": 56.33,
-        "impact": 61.49,
-        "community": 76.16,
-        "collaboration": 63.23
+        "overall": 57.31,
+        "activity": 46.8,
+        "impact": 61.24,
+        "community": 76.14,
+        "collaboration": 63.47
       },
-      "rank": 10
+      "rank": 12
     },
     {
       "login": "Mushud",
@@ -937,12 +1105,12 @@
       },
       "metrics": {
         "followers": 265,
-        "contributions365d": 2882,
-        "commits365d": 145,
+        "contributions365d": 3007,
+        "commits365d": 146,
         "issues365d": 0,
         "pullRequests365d": 0,
         "reviews365d": 0,
-        "restrictedContributions365d": 2734,
+        "restrictedContributions365d": 2858,
         "publicRepositories": 50,
         "repositoriesSampled": 50,
         "repoStatsTruncated": false,
@@ -984,187 +1152,19 @@
           "restrictedContributions": 1733
         },
         "2026": {
-          "contributions": 2711,
-          "commits": 145,
+          "contributions": 2965,
+          "commits": 146,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "restrictedContributions": 2563
+          "restrictedContributions": 2816
         }
       },
       "scores": {
-        "overall": 60.9,
-        "activity": 79.1,
-        "impact": 55.71,
-        "community": 75.86,
-        "collaboration": 0
-      },
-      "rank": 11
-    },
-    {
-      "login": "blackmann",
-      "name": "Degreat",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5024388?u=d978ad4cea1b82af74723e66bac2cbfd9e491996&v=4",
-      "profileUrl": "https://github.com/blackmann",
-      "bio": "I can draw. I can't code. 😕",
-      "company": "GR",
-      "accountCreatedAt": "2013-07-16T17:50:12Z",
-      "location": {
-        "raw": "Ghana",
-        "accepted": true,
-        "countryCode": "GH",
-        "country": "Ghana",
-        "city": null,
-        "region": null,
-        "confidence": 1,
-        "reason": "explicit-country"
-      },
-      "metrics": {
-        "followers": 341,
-        "contributions365d": 133,
-        "commits365d": 122,
-        "issues365d": 2,
-        "pullRequests365d": 0,
-        "reviews365d": 0,
-        "restrictedContributions365d": 0,
-        "publicRepositories": 102,
-        "repositoriesSampled": 100,
-        "repoStatsTruncated": true,
-        "starsReceived": 1257,
-        "forksReceived": 674,
-        "archivedRepositoriesSampled": 2
-      },
-      "metricsByYear": {
-        "2022": {
-          "contributions": 257,
-          "commits": 222,
-          "issues": 4,
-          "pullRequests": 4,
-          "reviews": 5,
-          "restrictedContributions": 0
-        },
-        "2023": {
-          "contributions": 731,
-          "commits": 634,
-          "issues": 9,
-          "pullRequests": 41,
-          "reviews": 24,
-          "restrictedContributions": 0
-        },
-        "2024": {
-          "contributions": 488,
-          "commits": 424,
-          "issues": 6,
-          "pullRequests": 20,
-          "reviews": 31,
-          "restrictedContributions": 0
-        },
-        "2025": {
-          "contributions": 207,
-          "commits": 167,
-          "issues": 1,
-          "pullRequests": 4,
-          "reviews": 27,
-          "restrictedContributions": 0
-        },
-        "2026": {
-          "contributions": 129,
-          "commits": 119,
-          "issues": 1,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        }
-      },
-      "scores": {
-        "overall": 60.62,
-        "activity": 48.63,
-        "impact": 100,
-        "community": 79.27,
-        "collaboration": 12.28
-      },
-      "rank": 12
-    },
-    {
-      "login": "LighteningCode",
-      "name": "Elvis Agbesi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/30559298?u=c1b3088f4d83ef046c9a0fbc4ae6a0c56e4902a4&v=4",
-      "profileUrl": "https://github.com/LighteningCode",
-      "bio": "Fullstack developer, Ex-Skateboarder, React-Native, React, Gatsby,NextJS ,NodeJS, PostgreSQL, GraphQL, MongoDB, Former President, COMPSSA, University of Ghana.",
-      "company": null,
-      "accountCreatedAt": "2017-07-29T21:45:18Z",
-      "location": {
-        "raw": "Ghana",
-        "accepted": true,
-        "countryCode": "GH",
-        "country": "Ghana",
-        "city": null,
-        "region": null,
-        "confidence": 1,
-        "reason": "explicit-country"
-      },
-      "metrics": {
-        "followers": 230,
-        "contributions365d": 1544,
-        "commits365d": 4,
-        "issues365d": 0,
-        "pullRequests365d": 0,
-        "reviews365d": 0,
-        "restrictedContributions365d": 1540,
-        "publicRepositories": 42,
-        "repositoriesSampled": 42,
-        "repoStatsTruncated": false,
-        "starsReceived": 65,
-        "forksReceived": 13,
-        "archivedRepositoriesSampled": 0
-      },
-      "metricsByYear": {
-        "2022": {
-          "contributions": 2483,
-          "commits": 187,
-          "issues": 3,
-          "pullRequests": 8,
-          "reviews": 0,
-          "restrictedContributions": 2274
-        },
-        "2023": {
-          "contributions": 1311,
-          "commits": 5,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 1305
-        },
-        "2024": {
-          "contributions": 1752,
-          "commits": 0,
-          "issues": 0,
-          "pullRequests": 1,
-          "reviews": 0,
-          "restrictedContributions": 1750
-        },
-        "2025": {
-          "contributions": 2037,
-          "commits": 3,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 2034
-        },
-        "2026": {
-          "contributions": 1480,
-          "commits": 4,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 1476
-        }
-      },
-      "scores": {
-        "overall": 58.27,
-        "activity": 72.9,
-        "impact": 57.49,
-        "community": 73.94,
+        "overall": 55.02,
+        "activity": 66.07,
+        "impact": 55.67,
+        "community": 75.84,
         "collaboration": 0
       },
       "rank": 13
@@ -1188,7 +1188,7 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 353,
+        "followers": 352,
         "contributions365d": 287,
         "commits365d": 1,
         "issues365d": 0,
@@ -1245,265 +1245,13 @@
         }
       },
       "scores": {
-        "overall": 57.72,
-        "activity": 56.23,
-        "impact": 70.15,
-        "community": 79.74,
-        "collaboration": 19.46
+        "overall": 53.43,
+        "activity": 46.71,
+        "impact": 70.1,
+        "community": 79.69,
+        "collaboration": 19.53
       },
       "rank": 14
-    },
-    {
-      "login": "kennydop",
-      "name": "Patrick Offei Danso ",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66583052?u=3d7d8a48e932a915729a1a5ee42b94a6a6ea8805&v=4",
-      "profileUrl": "https://github.com/kennydop",
-      "bio": "Game Developer and Software Engineer",
-      "company": null,
-      "accountCreatedAt": "2020-06-08T03:41:21Z",
-      "location": {
-        "raw": "Ghana",
-        "accepted": true,
-        "countryCode": "GH",
-        "country": "Ghana",
-        "city": null,
-        "region": null,
-        "confidence": 1,
-        "reason": "explicit-country"
-      },
-      "metrics": {
-        "followers": 228,
-        "contributions365d": 6491,
-        "commits365d": 55,
-        "issues365d": 0,
-        "pullRequests365d": 0,
-        "reviews365d": 0,
-        "restrictedContributions365d": 6434,
-        "publicRepositories": 44,
-        "repositoriesSampled": 44,
-        "repoStatsTruncated": false,
-        "starsReceived": 6,
-        "forksReceived": 0,
-        "archivedRepositoriesSampled": 0
-      },
-      "metricsByYear": {
-        "2022": {
-          "contributions": 370,
-          "commits": 133,
-          "issues": 0,
-          "pullRequests": 7,
-          "reviews": 0,
-          "restrictedContributions": 213
-        },
-        "2023": {
-          "contributions": 522,
-          "commits": 144,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 368
-        },
-        "2024": {
-          "contributions": 682,
-          "commits": 19,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 656
-        },
-        "2025": {
-          "contributions": 1057,
-          "commits": 13,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 1042
-        },
-        "2026": {
-          "contributions": 6429,
-          "commits": 55,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 6372
-        }
-      },
-      "scores": {
-        "overall": 56.48,
-        "activity": 87.16,
-        "impact": 24.74,
-        "community": 73.82,
-        "collaboration": 0
-      },
-      "rank": 15
-    },
-    {
-      "login": "codejoetheduke",
-      "name": "Duke Kojo Kongo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/144701830?u=1dffc729839c4ffa6be75e77e4dc80d0df632876&v=4",
-      "profileUrl": "https://github.com/codejoetheduke",
-      "bio": "Hi there! 👋\r\nI'm Duke Kongo, a passionate data scientist and software developer with a love for creating innovative solutions. ",
-      "company": "@SeViVI-Tese ",
-      "accountCreatedAt": "2023-09-11T14:09:35Z",
-      "location": {
-        "raw": "Accra, Ghana",
-        "accepted": true,
-        "countryCode": "GH",
-        "country": "Ghana",
-        "city": "Accra",
-        "region": null,
-        "confidence": 1,
-        "reason": "explicit-country"
-      },
-      "metrics": {
-        "followers": 444,
-        "contributions365d": 687,
-        "commits365d": 644,
-        "issues365d": 0,
-        "pullRequests365d": 0,
-        "reviews365d": 0,
-        "restrictedContributions365d": 0,
-        "publicRepositories": 101,
-        "repositoriesSampled": 100,
-        "repoStatsTruncated": true,
-        "starsReceived": 88,
-        "forksReceived": 9,
-        "archivedRepositoriesSampled": 0
-      },
-      "metricsByYear": {
-        "2022": {
-          "contributions": 0,
-          "commits": 0,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        },
-        "2023": {
-          "contributions": 40,
-          "commits": 32,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        },
-        "2024": {
-          "contributions": 93,
-          "commits": 82,
-          "issues": 1,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        },
-        "2025": {
-          "contributions": 2282,
-          "commits": 2234,
-          "issues": 1,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        },
-        "2026": {
-          "contributions": 224,
-          "commits": 187,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        }
-      },
-      "scores": {
-        "overall": 56.47,
-        "activity": 64.87,
-        "impact": 59.41,
-        "community": 82.85,
-        "collaboration": 0
-      },
-      "rank": 16
-    },
-    {
-      "login": "nyankahmensah",
-      "name": "Enoch Nana Nyankah Mensah",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50540587?u=2e5507719a922521c5d0a230a5475047457a959e&v=4",
-      "profileUrl": "https://github.com/nyankahmensah",
-      "bio": "Can't call myself a developer yet. My cousin @devDeclan says he is one though",
-      "company": "@polymorphlabs @dooverlabs @devDeclan",
-      "accountCreatedAt": "2019-05-12T07:31:50Z",
-      "location": {
-        "raw": "Accra, Ghana",
-        "accepted": true,
-        "countryCode": "GH",
-        "country": "Ghana",
-        "city": "Accra",
-        "region": null,
-        "confidence": 1,
-        "reason": "explicit-country"
-      },
-      "metrics": {
-        "followers": 291,
-        "contributions365d": 2520,
-        "commits365d": 0,
-        "issues365d": 0,
-        "pullRequests365d": 0,
-        "reviews365d": 0,
-        "restrictedContributions365d": 2520,
-        "publicRepositories": 20,
-        "repositoriesSampled": 20,
-        "repoStatsTruncated": false,
-        "starsReceived": 10,
-        "forksReceived": 3,
-        "archivedRepositoriesSampled": 1
-      },
-      "metricsByYear": {
-        "2022": {
-          "contributions": 1201,
-          "commits": 18,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 1180
-        },
-        "2023": {
-          "contributions": 5461,
-          "commits": 0,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 5461
-        },
-        "2024": {
-          "contributions": 3810,
-          "commits": 7,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 3802
-        },
-        "2025": {
-          "contributions": 3364,
-          "commits": 0,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 3364
-        },
-        "2026": {
-          "contributions": 2424,
-          "commits": 0,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 2424
-        }
-      },
-      "scores": {
-        "overall": 55.57,
-        "activity": 77.77,
-        "impact": 36.02,
-        "community": 77.12,
-        "collaboration": 0
-      },
-      "rank": 17
     },
     {
       "login": "Williano",
@@ -1524,7 +1272,7 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 429,
+        "followers": 425,
         "contributions365d": 82,
         "commits365d": 0,
         "issues365d": 0,
@@ -1535,7 +1283,7 @@
         "repositoriesSampled": 85,
         "repoStatsTruncated": false,
         "starsReceived": 744,
-        "forksReceived": 258,
+        "forksReceived": 255,
         "archivedRepositoriesSampled": 0
       },
       "metricsByYear": {
@@ -1581,13 +1329,349 @@
         }
       },
       "scores": {
-        "overall": 54.79,
-        "activity": 43.87,
-        "impact": 90.77,
-        "community": 82.38,
+        "overall": 51.4,
+        "activity": 36.45,
+        "impact": 90.65,
+        "community": 82.24,
+        "collaboration": 0
+      },
+      "rank": 15
+    },
+    {
+      "login": "kennydop",
+      "name": "Patrick Offei Danso ",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66583052?u=3d7d8a48e932a915729a1a5ee42b94a6a6ea8805&v=4",
+      "profileUrl": "https://github.com/kennydop",
+      "bio": "Game Developer and Software Engineer",
+      "company": null,
+      "accountCreatedAt": "2020-06-08T03:41:21Z",
+      "location": {
+        "raw": "Ghana",
+        "accepted": true,
+        "countryCode": "GH",
+        "country": "Ghana",
+        "city": null,
+        "region": null,
+        "confidence": 1,
+        "reason": "explicit-country"
+      },
+      "metrics": {
+        "followers": 235,
+        "contributions365d": 6901,
+        "commits365d": 55,
+        "issues365d": 0,
+        "pullRequests365d": 0,
+        "reviews365d": 0,
+        "restrictedContributions365d": 6844,
+        "publicRepositories": 44,
+        "repositoriesSampled": 44,
+        "repoStatsTruncated": false,
+        "starsReceived": 6,
+        "forksReceived": 0,
+        "archivedRepositoriesSampled": 0
+      },
+      "metricsByYear": {
+        "2022": {
+          "contributions": 370,
+          "commits": 133,
+          "issues": 0,
+          "pullRequests": 7,
+          "reviews": 0,
+          "restrictedContributions": 213
+        },
+        "2023": {
+          "contributions": 522,
+          "commits": 144,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 368
+        },
+        "2024": {
+          "contributions": 682,
+          "commits": 19,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 656
+        },
+        "2025": {
+          "contributions": 1057,
+          "commits": 13,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 1042
+        },
+        "2026": {
+          "contributions": 6865,
+          "commits": 55,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 6808
+        }
+      },
+      "scores": {
+        "overall": 50.13,
+        "activity": 72.92,
+        "impact": 24.72,
+        "community": 74.22,
+        "collaboration": 0
+      },
+      "rank": 16
+    },
+    {
+      "login": "codejoetheduke",
+      "name": "Duke Kojo Kongo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/144701830?u=1dffc729839c4ffa6be75e77e4dc80d0df632876&v=4",
+      "profileUrl": "https://github.com/codejoetheduke",
+      "bio": "Hi there! 👋\r\nI'm Duke Kongo, a passionate data scientist and software developer with a love for creating innovative solutions. ",
+      "company": "@SeViVI-Tese ",
+      "accountCreatedAt": "2023-09-11T14:09:35Z",
+      "location": {
+        "raw": "Accra, Ghana",
+        "accepted": true,
+        "countryCode": "GH",
+        "country": "Ghana",
+        "city": "Accra",
+        "region": null,
+        "confidence": 1,
+        "reason": "explicit-country"
+      },
+      "metrics": {
+        "followers": 442,
+        "contributions365d": 464,
+        "commits365d": 426,
+        "issues365d": 0,
+        "pullRequests365d": 0,
+        "reviews365d": 0,
+        "restrictedContributions365d": 0,
+        "publicRepositories": 101,
+        "repositoriesSampled": 100,
+        "repoStatsTruncated": true,
+        "starsReceived": 88,
+        "forksReceived": 9,
+        "archivedRepositoriesSampled": 0
+      },
+      "metricsByYear": {
+        "2022": {
+          "contributions": 0,
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 0
+        },
+        "2023": {
+          "contributions": 40,
+          "commits": 32,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 0
+        },
+        "2024": {
+          "contributions": 93,
+          "commits": 82,
+          "issues": 1,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 0
+        },
+        "2025": {
+          "contributions": 2282,
+          "commits": 2234,
+          "issues": 1,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 0
+        },
+        "2026": {
+          "contributions": 231,
+          "commits": 194,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 0
+        }
+      },
+      "scores": {
+        "overall": 50.06,
+        "activity": 50.66,
+        "impact": 59.37,
+        "community": 82.77,
+        "collaboration": 0
+      },
+      "rank": 17
+    },
+    {
+      "login": "nyankahmensah",
+      "name": "Enoch Nana Nyankah Mensah",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50540587?u=2e5507719a922521c5d0a230a5475047457a959e&v=4",
+      "profileUrl": "https://github.com/nyankahmensah",
+      "bio": "Can't call myself a developer yet. My cousin @devDeclan says he is one though",
+      "company": "@polymorphlabs @dooverlabs @devDeclan",
+      "accountCreatedAt": "2019-05-12T07:31:50Z",
+      "location": {
+        "raw": "Accra, Ghana",
+        "accepted": true,
+        "countryCode": "GH",
+        "country": "Ghana",
+        "city": "Accra",
+        "region": null,
+        "confidence": 1,
+        "reason": "explicit-country"
+      },
+      "metrics": {
+        "followers": 291,
+        "contributions365d": 2641,
+        "commits365d": 0,
+        "issues365d": 0,
+        "pullRequests365d": 0,
+        "reviews365d": 0,
+        "restrictedContributions365d": 2641,
+        "publicRepositories": 20,
+        "repositoriesSampled": 20,
+        "repoStatsTruncated": false,
+        "starsReceived": 10,
+        "forksReceived": 3,
+        "archivedRepositoriesSampled": 1
+      },
+      "metricsByYear": {
+        "2022": {
+          "contributions": 1201,
+          "commits": 18,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 1180
+        },
+        "2023": {
+          "contributions": 5461,
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 5461
+        },
+        "2024": {
+          "contributions": 3810,
+          "commits": 7,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 3802
+        },
+        "2025": {
+          "contributions": 3364,
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 3364
+        },
+        "2026": {
+          "contributions": 2598,
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 2598
+        }
+      },
+      "scores": {
+        "overall": 49.81,
+        "activity": 65,
+        "impact": 36,
+        "community": 77.11,
         "collaboration": 0
       },
       "rank": 18
+    },
+    {
+      "login": "adjeibernardmarfo",
+      "name": "Bernard Marfo Adjei",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/141770969?u=9644b97474a52627d0d57aa716fde82913adcd3a&v=4",
+      "profileUrl": "https://github.com/adjeibernardmarfo",
+      "bio": "Specializing in ML, NLP and Embedded AI to build efficient, intelligent systems for autonomous sensing.",
+      "company": null,
+      "accountCreatedAt": "2023-08-08T18:58:39Z",
+      "location": {
+        "raw": "Accra, Ghana",
+        "accepted": true,
+        "countryCode": "GH",
+        "country": "Ghana",
+        "city": "Accra",
+        "region": null,
+        "confidence": 1,
+        "reason": "explicit-country"
+      },
+      "metrics": {
+        "followers": 237,
+        "contributions365d": 438,
+        "commits365d": 250,
+        "issues365d": 80,
+        "pullRequests365d": 65,
+        "reviews365d": 3,
+        "restrictedContributions365d": 36,
+        "publicRepositories": 10,
+        "repositoriesSampled": 10,
+        "repoStatsTruncated": false,
+        "starsReceived": 0,
+        "forksReceived": 1,
+        "archivedRepositoriesSampled": 0
+      },
+      "metricsByYear": {
+        "2022": {
+          "contributions": 0,
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 0
+        },
+        "2023": {
+          "contributions": 7,
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 6
+        },
+        "2024": {
+          "contributions": 12,
+          "commits": 3,
+          "issues": 0,
+          "pullRequests": 1,
+          "reviews": 0,
+          "restrictedContributions": 2
+        },
+        "2025": {
+          "contributions": 11,
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 4,
+          "reviews": 0,
+          "restrictedContributions": 5
+        },
+        "2026": {
+          "contributions": 434,
+          "commits": 250,
+          "issues": 80,
+          "pullRequests": 65,
+          "reviews": 3,
+          "restrictedContributions": 34
+        }
+      },
+      "scores": {
+        "overall": 49.77,
+        "activity": 50.19,
+        "impact": 13.96,
+        "community": 74.33,
+        "collaboration": 83.66
+      },
+      "rank": 19
     },
     {
       "login": "wycliffecomputerdoc",
@@ -1608,14 +1692,14 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 608,
+        "followers": 611,
         "contributions365d": 518,
         "commits365d": 39,
         "issues365d": 0,
         "pullRequests365d": 0,
         "reviews365d": 0,
-        "restrictedContributions365d": 407,
-        "publicRepositories": 119,
+        "restrictedContributions365d": 378,
+        "publicRepositories": 154,
         "repositoriesSampled": 100,
         "repoStatsTruncated": true,
         "starsReceived": 66,
@@ -1661,269 +1745,17 @@
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "restrictedContributions": 407
+          "restrictedContributions": 378
         }
       },
       "scores": {
-        "overall": 54.36,
-        "activity": 62.07,
-        "impact": 53.46,
-        "community": 87.11,
+        "overall": 49.64,
+        "activity": 51.57,
+        "impact": 53.42,
+        "community": 87.16,
         "collaboration": 0
-      },
-      "rank": 19
-    },
-    {
-      "login": "Randynot",
-      "name": "Caleb Agyemang Prempeh ",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/201289103?u=c49656af4926d3666ef176c021aa7d322aff3d8a&v=4",
-      "profileUrl": "https://github.com/Randynot",
-      "bio": "success is in the efforts so if a Nigga tries his hardest I am at peace God didn't deal it in his group of cards for me . Zugzwang!",
-      "company": null,
-      "accountCreatedAt": "2025-02-28T21:46:12Z",
-      "location": {
-        "raw": "Kumasi,Ghana",
-        "accepted": true,
-        "countryCode": "GH",
-        "country": "Ghana",
-        "city": "Kumasi",
-        "region": null,
-        "confidence": 1,
-        "reason": "explicit-country"
-      },
-      "metrics": {
-        "followers": 275,
-        "contributions365d": 2282,
-        "commits365d": 43,
-        "issues365d": 0,
-        "pullRequests365d": 5,
-        "reviews365d": 0,
-        "restrictedContributions365d": 2217,
-        "publicRepositories": 20,
-        "repositoriesSampled": 20,
-        "repoStatsTruncated": false,
-        "starsReceived": 1,
-        "forksReceived": 0,
-        "archivedRepositoriesSampled": 0
-      },
-      "metricsByYear": {
-        "2022": {
-          "contributions": 0,
-          "commits": 0,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        },
-        "2023": {
-          "contributions": 0,
-          "commits": 0,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        },
-        "2024": {
-          "contributions": 0,
-          "commits": 0,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        },
-        "2025": {
-          "contributions": 57,
-          "commits": 8,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 45
-        },
-        "2026": {
-          "contributions": 2282,
-          "commits": 43,
-          "issues": 0,
-          "pullRequests": 5,
-          "reviews": 0,
-          "restrictedContributions": 2217
-        }
-      },
-      "scores": {
-        "overall": 52.97,
-        "activity": 76.78,
-        "impact": 8.81,
-        "community": 76.36,
-        "collaboration": 31.74
       },
       "rank": 20
-    },
-    {
-      "login": "Manasseh-Ankrah",
-      "name": "Mandev🤓💻❤‍🔥",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66146297?u=ce744030919d11df09d5eb2f8e32b68fa09f983e&v=4",
-      "profileUrl": "https://github.com/Manasseh-Ankrah",
-      "bio": " Integration Support Engineer @ Fidelity Bank Ghana, Software Engineer🔥 - Java 💥| Spring Boot⭐️ |  Microservices 💪 |  Nodejs⚡️| React 🙌 | React Native💯|",
-      "company": "Fidelity Bank Ghana",
-      "accountCreatedAt": "2020-05-29T23:21:49Z",
-      "location": {
-        "raw": "Ghana",
-        "accepted": true,
-        "countryCode": "GH",
-        "country": "Ghana",
-        "city": null,
-        "region": null,
-        "confidence": 1,
-        "reason": "explicit-country"
-      },
-      "metrics": {
-        "followers": 331,
-        "contributions365d": 1136,
-        "commits365d": 50,
-        "issues365d": 0,
-        "pullRequests365d": 0,
-        "reviews365d": 0,
-        "restrictedContributions365d": 1075,
-        "publicRepositories": 142,
-        "repositoriesSampled": 100,
-        "repoStatsTruncated": true,
-        "starsReceived": 12,
-        "forksReceived": 2,
-        "archivedRepositoriesSampled": 0
-      },
-      "metricsByYear": {
-        "2022": {
-          "contributions": 352,
-          "commits": 59,
-          "issues": 4,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 260
-        },
-        "2023": {
-          "contributions": 2602,
-          "commits": 22,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 2541
-        },
-        "2024": {
-          "contributions": 1881,
-          "commits": 172,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 1667
-        },
-        "2025": {
-          "contributions": 1169,
-          "commits": 16,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 1142
-        },
-        "2026": {
-          "contributions": 1089,
-          "commits": 50,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 1029
-        }
-      },
-      "scores": {
-        "overall": 52.27,
-        "activity": 69.86,
-        "impact": 36.02,
-        "community": 78.87,
-        "collaboration": 0
-      },
-      "rank": 21
-    },
-    {
-      "login": "Cittykitten",
-      "name": "Tegah Tiana",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/188477543?u=db27418072453527b809a0fa7df3ab3962cd4b1c&v=4",
-      "profileUrl": "https://github.com/Cittykitten",
-      "bio": "Frontend Web developer, UI/UX Designer",
-      "company": "University of Ghana",
-      "accountCreatedAt": "2024-11-14T15:21:42Z",
-      "location": {
-        "raw": " Ghana",
-        "accepted": true,
-        "countryCode": "GH",
-        "country": "Ghana",
-        "city": null,
-        "region": null,
-        "confidence": 1,
-        "reason": "explicit-country"
-      },
-      "metrics": {
-        "followers": 401,
-        "contributions365d": 562,
-        "commits365d": 393,
-        "issues365d": 0,
-        "pullRequests365d": 0,
-        "reviews365d": 0,
-        "restrictedContributions365d": 153,
-        "publicRepositories": 110,
-        "repositoriesSampled": 100,
-        "repoStatsTruncated": true,
-        "starsReceived": 33,
-        "forksReceived": 3,
-        "archivedRepositoriesSampled": 0
-      },
-      "metricsByYear": {
-        "2022": {
-          "contributions": 0,
-          "commits": 0,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        },
-        "2023": {
-          "contributions": 0,
-          "commits": 0,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        },
-        "2024": {
-          "contributions": 4,
-          "commits": 0,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 0
-        },
-        "2025": {
-          "contributions": 1028,
-          "commits": 297,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 655
-        },
-        "2026": {
-          "contributions": 441,
-          "commits": 311,
-          "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 116
-        }
-      },
-      "scores": {
-        "overall": 52.24,
-        "activity": 62.88,
-        "impact": 46.9,
-        "community": 81.47,
-        "collaboration": 0
-      },
-      "rank": 22
     },
     {
       "login": "elidotco",
@@ -1944,13 +1776,13 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 516,
-        "contributions365d": 81,
-        "commits365d": 63,
+        "followers": 514,
+        "contributions365d": 98,
+        "commits365d": 57,
         "issues365d": 0,
         "pullRequests365d": 2,
         "reviews365d": 0,
-        "restrictedContributions365d": 5,
+        "restrictedContributions365d": 29,
         "publicRepositories": 84,
         "repositoriesSampled": 84,
         "repoStatsTruncated": false,
@@ -1992,54 +1824,54 @@
           "restrictedContributions": 2
         },
         "2026": {
-          "contributions": 71,
+          "contributions": 95,
           "commits": 54,
           "issues": 0,
           "pullRequests": 2,
           "reviews": 0,
-          "restrictedContributions": 5
+          "restrictedContributions": 29
         }
       },
       "scores": {
-        "overall": 52.2,
-        "activity": 43.75,
-        "impact": 67.42,
-        "community": 84.88,
-        "collaboration": 19.46
+        "overall": 49.55,
+        "activity": 37.9,
+        "impact": 67.38,
+        "community": 84.82,
+        "collaboration": 19.53
       },
-      "rank": 23
+      "rank": 21
     },
     {
-      "login": "adjeibernardmarfo",
-      "name": "Bernard Marfo Adjei",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/141770969?u=9644b97474a52627d0d57aa716fde82913adcd3a&v=4",
-      "profileUrl": "https://github.com/adjeibernardmarfo",
-      "bio": "Specializing in AI and Embedded AI to build efficient, intelligent systems for autonomous sensing.",
-      "company": null,
-      "accountCreatedAt": "2023-08-08T18:58:39Z",
+      "login": "Cittykitten",
+      "name": "Tegah Tiana",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/188477543?u=db27418072453527b809a0fa7df3ab3962cd4b1c&v=4",
+      "profileUrl": "https://github.com/Cittykitten",
+      "bio": "Frontend Web developer, UI/UX Designer",
+      "company": "University of Ghana",
+      "accountCreatedAt": "2024-11-14T15:21:42Z",
       "location": {
-        "raw": "Accra, Ghana",
+        "raw": " Ghana",
         "accepted": true,
         "countryCode": "GH",
         "country": "Ghana",
-        "city": "Accra",
+        "city": null,
         "region": null,
         "confidence": 1,
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 242,
-        "contributions365d": 301,
-        "commits365d": 169,
-        "issues365d": 51,
-        "pullRequests365d": 41,
-        "reviews365d": 2,
-        "restrictedContributions365d": 35,
-        "publicRepositories": 9,
-        "repositoriesSampled": 9,
-        "repoStatsTruncated": false,
-        "starsReceived": 0,
-        "forksReceived": 1,
+        "followers": 396,
+        "contributions365d": 547,
+        "commits365d": 405,
+        "issues365d": 0,
+        "pullRequests365d": 0,
+        "reviews365d": 0,
+        "restrictedContributions365d": 125,
+        "publicRepositories": 111,
+        "repositoriesSampled": 100,
+        "repoStatsTruncated": true,
+        "starsReceived": 33,
+        "forksReceived": 3,
         "archivedRepositoriesSampled": 0
       },
       "metricsByYear": {
@@ -2052,44 +1884,212 @@
           "restrictedContributions": 0
         },
         "2023": {
-          "contributions": 7,
+          "contributions": 0,
           "commits": 0,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "restrictedContributions": 6
+          "restrictedContributions": 0
         },
         "2024": {
-          "contributions": 12,
-          "commits": 3,
-          "issues": 0,
-          "pullRequests": 1,
-          "reviews": 0,
-          "restrictedContributions": 2
-        },
-        "2025": {
-          "contributions": 11,
+          "contributions": 4,
           "commits": 0,
           "issues": 0,
-          "pullRequests": 4,
+          "pullRequests": 0,
           "reviews": 0,
-          "restrictedContributions": 4
+          "restrictedContributions": 0
+        },
+        "2025": {
+          "contributions": 1028,
+          "commits": 297,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 655
         },
         "2026": {
-          "contributions": 297,
-          "commits": 169,
-          "issues": 51,
-          "pullRequests": 41,
-          "reviews": 2,
-          "restrictedContributions": 34
+          "contributions": 454,
+          "commits": 323,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 116
         }
       },
       "scores": {
-        "overall": 51.51,
-        "activity": 56.7,
-        "impact": 13.97,
-        "community": 74.63,
-        "collaboration": 75.38
+        "overall": 47.32,
+        "activity": 52.02,
+        "impact": 46.87,
+        "community": 81.28,
+        "collaboration": 0
+      },
+      "rank": 22
+    },
+    {
+      "login": "Randynot",
+      "name": "Caleb Agyemang Prempeh ",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/201289103?u=c49656af4926d3666ef176c021aa7d322aff3d8a&v=4",
+      "profileUrl": "https://github.com/Randynot",
+      "bio": "success is in the efforts so if a Nigga tries his hardest I am at peace God didn't deal it in his group of cards for me . Zugzwang!",
+      "company": null,
+      "accountCreatedAt": "2025-02-28T21:46:12Z",
+      "location": {
+        "raw": "Kumasi,Ghana",
+        "accepted": true,
+        "countryCode": "GH",
+        "country": "Ghana",
+        "city": "Kumasi",
+        "region": null,
+        "confidence": 1,
+        "reason": "explicit-country"
+      },
+      "metrics": {
+        "followers": 275,
+        "contributions365d": 2298,
+        "commits365d": 43,
+        "issues365d": 0,
+        "pullRequests365d": 5,
+        "reviews365d": 0,
+        "restrictedContributions365d": 2233,
+        "publicRepositories": 20,
+        "repositoriesSampled": 20,
+        "repoStatsTruncated": false,
+        "starsReceived": 1,
+        "forksReceived": 0,
+        "archivedRepositoriesSampled": 0
+      },
+      "metricsByYear": {
+        "2022": {
+          "contributions": 0,
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 0
+        },
+        "2023": {
+          "contributions": 0,
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 0
+        },
+        "2024": {
+          "contributions": 0,
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 0
+        },
+        "2025": {
+          "contributions": 57,
+          "commits": 8,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 45
+        },
+        "2026": {
+          "contributions": 2298,
+          "commits": 43,
+          "issues": 0,
+          "pullRequests": 5,
+          "reviews": 0,
+          "restrictedContributions": 2233
+        }
+      },
+      "scores": {
+        "overall": 47.16,
+        "activity": 63.85,
+        "impact": 8.81,
+        "community": 76.34,
+        "collaboration": 31.86
+      },
+      "rank": 23
+    },
+    {
+      "login": "Manasseh-Ankrah",
+      "name": "Mandev🤓💻❤‍🔥",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66146297?u=ce744030919d11df09d5eb2f8e32b68fa09f983e&v=4",
+      "profileUrl": "https://github.com/Manasseh-Ankrah",
+      "bio": " Integration Support Engineer @ Fidelity Bank Ghana, Software Engineer🔥 - Java 💥| Spring Boot⭐️ |  Microservices 💪 |  Nodejs⚡️| React 🙌 | React Native💯|",
+      "company": "Fidelity Bank Ghana",
+      "accountCreatedAt": "2020-05-29T23:21:49Z",
+      "location": {
+        "raw": "Ghana",
+        "accepted": true,
+        "countryCode": "GH",
+        "country": "Ghana",
+        "city": null,
+        "region": null,
+        "confidence": 1,
+        "reason": "explicit-country"
+      },
+      "metrics": {
+        "followers": 331,
+        "contributions365d": 1127,
+        "commits365d": 50,
+        "issues365d": 0,
+        "pullRequests365d": 0,
+        "reviews365d": 0,
+        "restrictedContributions365d": 1067,
+        "publicRepositories": 142,
+        "repositoriesSampled": 100,
+        "repoStatsTruncated": true,
+        "starsReceived": 12,
+        "forksReceived": 2,
+        "archivedRepositoriesSampled": 0
+      },
+      "metricsByYear": {
+        "2022": {
+          "contributions": 352,
+          "commits": 59,
+          "issues": 4,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 260
+        },
+        "2023": {
+          "contributions": 2602,
+          "commits": 22,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 2541
+        },
+        "2024": {
+          "contributions": 1881,
+          "commits": 172,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 1667
+        },
+        "2025": {
+          "contributions": 1169,
+          "commits": 16,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 1142
+        },
+        "2026": {
+          "contributions": 1093,
+          "commits": 50,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "restrictedContributions": 1033
+        }
+      },
+      "scores": {
+        "overall": 46.92,
+        "activity": 57.97,
+        "impact": 36,
+        "community": 78.85,
+        "collaboration": 0
       },
       "rank": 24
     },
@@ -2113,8 +2113,8 @@
       },
       "metrics": {
         "followers": 355,
-        "contributions365d": 85,
-        "commits365d": 1,
+        "contributions365d": 84,
+        "commits365d": 0,
         "issues365d": 0,
         "pullRequests365d": 0,
         "reviews365d": 0,
@@ -2169,10 +2169,10 @@
         }
       },
       "scores": {
-        "overall": 45.99,
-        "activity": 44.23,
-        "impact": 56.48,
-        "community": 79.81,
+        "overall": 42.57,
+        "activity": 36.65,
+        "impact": 56.44,
+        "community": 79.8,
         "collaboration": 0
       },
       "rank": 25
@@ -2196,7 +2196,7 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 278,
+        "followers": 276,
         "contributions365d": 37,
         "commits365d": 0,
         "issues365d": 0,
@@ -2253,10 +2253,10 @@
         }
       },
       "scores": {
-        "overall": 41.36,
-        "activity": 36.12,
-        "impact": 54.55,
-        "community": 76.5,
+        "overall": 38.59,
+        "activity": 30.01,
+        "impact": 54.51,
+        "community": 76.39,
         "collaboration": 0
       },
       "rank": 26
@@ -2337,10 +2337,10 @@
         }
       },
       "scores": {
-        "overall": 36.21,
+        "overall": 36.19,
         "activity": 0,
-        "impact": 88.82,
-        "community": 93.35,
+        "impact": 88.76,
+        "community": 93.33,
         "collaboration": 0
       },
       "rank": 27
@@ -2421,10 +2421,10 @@
         }
       },
       "scores": {
-        "overall": 31.97,
+        "overall": 31.95,
         "activity": 0,
-        "impact": 83.4,
-        "community": 74.11,
+        "impact": 83.34,
+        "community": 74.1,
         "collaboration": 0
       },
       "rank": 28
@@ -2505,10 +2505,10 @@
         }
       },
       "scores": {
-        "overall": 29.38,
-        "activity": 6.88,
-        "impact": 57.49,
-        "community": 79.43,
+        "overall": 28.85,
+        "activity": 5.72,
+        "impact": 57.45,
+        "community": 79.41,
         "collaboration": 0
       },
       "rank": 29
@@ -2532,7 +2532,7 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 383,
+        "followers": 384,
         "contributions365d": 0,
         "commits365d": 0,
         "issues365d": 0,
@@ -2589,10 +2589,10 @@
         }
       },
       "scores": {
-        "overall": 24.81,
+        "overall": 24.8,
         "activity": 0,
-        "impact": 50.71,
-        "community": 80.84,
+        "impact": 50.68,
+        "community": 80.86,
         "collaboration": 0
       },
       "rank": 30
