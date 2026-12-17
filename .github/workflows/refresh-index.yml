@@ -35,6 +35,9 @@ jobs:
         with:
           node-version: 24
 
+      - name: Install pinned validation dependencies
+        run: npm ci --ignore-scripts
+
       - name: Configure dataset publisher
         run: |
           git config user.name "github-actions[bot]"

@@ -180,3 +180,74 @@ test('retries transient GraphQL INTERNAL errors but not validation errors', asyn
   await assert.rejects(() => invalidGraphql('query { missing }'), GitHubGraphQLError);
   assert.equal(validationCalls, 1);
 });
+
+test('retries a truncated HTTP 200 JSON body without waiting for a non-depleted rate reset', async () => {
+  const sleeps = [];
+  let calls = 0;
+  const graphql = createGraphQLClient({
+    token: 'test-token',
+    fetchImpl: async () => {
+      calls += 1;
+      if (calls === 1) return new Response('{"data":', {
+        status: 200, headers: { 'x-github-request-id': 'incident', 'x-ratelimit-remaining': '9877',
+          'x-ratelimit-reset': String(Math.floor(Date.now() / 1000) + 3600) }
+      });
+      return response(200, { data: { viewer: { login: 'octocat' } } });
+    },
+    sleep: async (ms) => sleeps.push(ms), random: () => 0, baseDelayMs: 10, maxDelayMs: 100
+  });
+  assert.equal((await graphql('query { viewer { login } }')).viewer.login, 'octocat');
+  assert.equal(calls, 2);
+  assert.deepEqual(sleeps, [10]);
+});
+
+test('malformed successful responses exhaust a bounded retry budget without publishing empty data', async () => {
+  for (const payload of [null, [], {}, { data: null }, { errors: 'invalid' }]) {
+    let calls = 0;
+    const waits = [];
+    const graphql = createGraphQLClient({
+      token: 'test-token',
+      fetchImpl: async () => { calls += 1; return response(200, payload, { 'x-github-request-id': 'bad-body' }); },
+      maxAttempts: 3, baseDelayMs: 10, maxDelayMs: 100, random: () => 0,
+      sleep: async (ms) => waits.push(ms)
+    });
+    await assert.rejects(() => graphql('query { viewer { login } }'), (error) => {
+      assert.ok(error instanceof GitHubGraphQLError);
+      assert.equal(error.details.status, 200);
+      assert.equal(error.details.requestId, 'bad-body');
+      assert.equal(error.details.retryable, true);
+      assert.equal(error.details.attempts, 3);
+      assert.equal(error.details.payload, null);
+      return true;
+    });
+    assert.equal(calls, 3);
+    assert.deepEqual(waits, [10, 20]);
+  }
+});
+
+test('does not retry an unreadable HTTP 401 response', async () => {
+  let calls = 0;
+  const graphql = createGraphQLClient({
+    token: 'bad-token',
+    fetchImpl: async () => { calls += 1; return new Response('not JSON', { status: 401 }); },
+    sleep: async () => { assert.fail('unexpected retry'); }
+  });
+  await assert.rejects(() => graphql('query { viewer { login } }'), (error) =>
+    error.details.status === 401 && error.details.attempts === 1 && error.details.retryable === false);
+  assert.equal(calls, 1);
+});
+
+test('retries a body read that aborts after response headers arrive', async () => {
+  let calls = 0;
+  const graphql = createGraphQLClient({
+    token: 'test-token',
+    fetchImpl: async () => {
+      calls += 1;
+      if (calls === 1) return { ...response(200, null), json: async () => { throw new DOMException('Aborted', 'AbortError'); } };
+      return response(200, { data: { ok: true } });
+    },
+    sleep: async () => {}, maxAttempts: 2
+  });
+  assert.deepEqual(await graphql('query { ok }'), { ok: true });
+  assert.equal(calls, 2);
+});
