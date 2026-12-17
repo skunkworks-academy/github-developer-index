@@ -131,13 +131,22 @@ export function createGraphQLClient({
           signal: controller.signal
         });
 
+        // A successful HTTP status does not guarantee a complete GraphQL response.
+        // Body reads can fail after headers arrive (e.g. truncated JSON or a timeout).
         const payload = await response.json().catch(() => null);
-        const retryable = isRetryableHttpResponse(response);
-        const details = responseDetails(response, payload, attempt, retryable);
+        const isObject = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
+        const validErrors = payload?.errors === undefined || (Array.isArray(payload.errors)
+          && payload.errors.every((item) => isObject(item) && typeof item.message === 'string'));
+        const invalidPayload = response.ok && (!isObject(payload) || !validErrors
+          || (!payload.errors?.length && !isObject(payload.data)));
+        const retryable = invalidPayload || isRetryableHttpResponse(response);
+        const details = responseDetails(response, invalidPayload ? null : payload, attempt, retryable);
 
-        if (!response.ok) {
+        if (!response.ok || invalidPayload) {
           const error = new GitHubGraphQLError(
-            `GitHub GraphQL request failed with HTTP ${response.status}.`,
+            invalidPayload
+              ? 'GitHub GraphQL returned an invalid JSON payload.'
+              : `GitHub GraphQL request failed with HTTP ${response.status}.`,
             details
           );
 
@@ -157,14 +166,6 @@ export function createGraphQLClient({
             random
           }));
           continue;
-        }
-
-        if (!payload || typeof payload !== 'object') {
-          throw new GitHubGraphQLError('GitHub GraphQL returned an invalid JSON payload.', {
-            ...details,
-            retryable: false,
-            attempts: attempt
-          });
         }
 
         if (payload.errors?.length) {
