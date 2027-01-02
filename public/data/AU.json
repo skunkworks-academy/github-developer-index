@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T03:13:04.229Z",
+  "generatedAt": "2027-01-02T03:15:13.672Z",
   "source": {
     "provider": "GitHub",
     "api": "GraphQL",
@@ -21,7 +21,7 @@
     {
       "year": 2027,
       "from": "2027-01-01T00:00:00.000Z",
-      "to": "2027-01-01T03:13:04.229Z",
+      "to": "2027-01-02T03:15:13.672Z",
       "complete": false
     },
     {
@@ -72,8 +72,8 @@
     "acceptedCandidates": 30,
     "rejectedCandidates": 0,
     "window": {
-      "from": "2026-01-01T03:13:04.229Z",
-      "to": "2027-01-01T03:13:04.229Z"
+      "from": "2026-01-02T03:15:13.672Z",
+      "to": "2027-01-02T03:15:13.672Z"
     }
   },
   "developers": [
@@ -97,16 +97,16 @@
       },
       "metrics": {
         "followers": 6974,
-        "contributions365d": 8888,
-        "commits365d": 1296,
-        "issues365d": 180,
-        "pullRequests365d": 1254,
-        "reviews365d": 509,
-        "restrictedContributions365d": 5620,
+        "contributions365d": 8960,
+        "commits365d": 1321,
+        "issues365d": 183,
+        "pullRequests365d": 1278,
+        "reviews365d": 522,
+        "restrictedContributions365d": 5626,
         "publicRepositories": 192,
         "repositoriesSampled": 100,
         "repoStatsTruncated": true,
-        "starsReceived": 13707,
+        "starsReceived": 13704,
         "forksReceived": 1348,
         "archivedRepositoriesSampled": 16
       },
@@ -136,28 +136,28 @@
           "restrictedContributions": 3021
         },
         "2026": {
-          "contributions": 8866,
-          "commits": 1296,
+          "contributions": 8879,
+          "commits": 1309,
           "issues": 176,
           "pullRequests": 1240,
           "reviews": 507,
           "restrictedContributions": 5618
         },
         "2027": {
-          "contributions": 22,
-          "commits": 0,
-          "issues": 4,
-          "pullRequests": 14,
-          "reviews": 2,
-          "restrictedContributions": 2
+          "contributions": 91,
+          "commits": 12,
+          "issues": 7,
+          "pullRequests": 38,
+          "reviews": 15,
+          "restrictedContributions": 18
         }
       },
       "scores": {
-        "overall": 92.67,
-        "activity": 94.08,
+        "overall": 92.68,
+        "activity": 94.13,
         "impact": 90.72,
         "community": 93.32,
-        "collaboration": 91.06
+        "collaboration": 90.96
       },
       "rank": 1
     },
@@ -180,11 +180,11 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 7821,
-        "contributions365d": 15752,
-        "commits365d": 12404,
+        "followers": 7822,
+        "contributions365d": 15813,
+        "commits365d": 12446,
         "issues365d": 2090,
-        "pullRequests365d": 1224,
+        "pullRequests365d": 1243,
         "reviews365d": 26,
         "restrictedContributions365d": 0,
         "publicRepositories": 71,
@@ -228,20 +228,20 @@
           "restrictedContributions": 0
         },
         "2027": {
-          "contributions": 1,
-          "commits": 1,
+          "contributions": 69,
+          "commits": 50,
           "issues": 0,
-          "pullRequests": 0,
+          "pullRequests": 19,
           "reviews": 0,
           "restrictedContributions": 0
         }
       },
       "scores": {
-        "overall": 89.41,
+        "overall": 89.37,
         "activity": 100,
         "impact": 65.63,
-        "community": 94.52,
-        "collaboration": 92.14
+        "community": 94.53,
+        "collaboration": 91.88
       },
       "rank": 2
     },
@@ -265,12 +265,12 @@
       },
       "metrics": {
         "followers": 2578,
-        "contributions365d": 5164,
-        "commits365d": 1390,
+        "contributions365d": 5284,
+        "commits365d": 1400,
         "issues365d": 84,
-        "pullRequests365d": 807,
-        "reviews365d": 2413,
-        "restrictedContributions365d": 457,
+        "pullRequests365d": 817,
+        "reviews365d": 2505,
+        "restrictedContributions365d": 465,
         "publicRepositories": 190,
         "repositoriesSampled": 100,
         "repoStatsTruncated": true,
@@ -312,17 +312,17 @@
           "restrictedContributions": 457
         },
         "2027": {
-          "contributions": 3,
-          "commits": 1,
+          "contributions": 123,
+          "commits": 11,
           "issues": 0,
-          "pullRequests": 2,
-          "reviews": 0,
-          "restrictedContributions": 0
+          "pullRequests": 12,
+          "reviews": 92,
+          "restrictedContributions": 8
         }
       },
       "scores": {
-        "overall": 88.78,
-        "activity": 88.46,
+        "overall": 88.87,
+        "activity": 88.66,
         "impact": 86.2,
         "community": 82.83,
         "collaboration": 100
@@ -348,7 +348,7 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 2158,
+        "followers": 2159,
         "contributions365d": 3598,
         "commits365d": 924,
         "issues365d": 318,
@@ -359,7 +359,7 @@
         "repositoriesSampled": 100,
         "repoStatsTruncated": true,
         "starsReceived": 4897,
-        "forksReceived": 2146,
+        "forksReceived": 2147,
         "archivedRepositoriesSampled": 2
       },
       "metricsByYear": {
@@ -405,11 +405,11 @@
         }
       },
       "scores": {
-        "overall": 85.72,
-        "activity": 84.72,
+        "overall": 85.65,
+        "activity": 84.69,
         "impact": 85.31,
-        "community": 80.95,
-        "collaboration": 94.16
+        "community": 80.96,
+        "collaboration": 93.8
       },
       "rank": 4
     },
@@ -443,7 +443,7 @@
         "repositoriesSampled": 54,
         "repoStatsTruncated": false,
         "starsReceived": 7448,
-        "forksReceived": 1681,
+        "forksReceived": 1683,
         "archivedRepositoriesSampled": 0
       },
       "metricsByYear": {
@@ -489,11 +489,11 @@
         }
       },
       "scores": {
-        "overall": 85.66,
-        "activity": 86.42,
-        "impact": 86.82,
+        "overall": 85.6,
+        "activity": 86.39,
+        "impact": 86.83,
         "community": 81.49,
-        "collaboration": 85.61
+        "collaboration": 85.28
       },
       "rank": 5
     },
@@ -516,13 +516,13 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 2554,
-        "contributions365d": 2144,
-        "commits365d": 702,
+        "followers": 2553,
+        "contributions365d": 2156,
+        "commits365d": 703,
         "issues365d": 4,
-        "pullRequests365d": 663,
+        "pullRequests365d": 662,
         "reviews365d": 459,
-        "restrictedContributions365d": 314,
+        "restrictedContributions365d": 326,
         "publicRepositories": 29,
         "repositoriesSampled": 29,
         "repoStatsTruncated": false,
@@ -564,20 +564,20 @@
           "restrictedContributions": 305
         },
         "2027": {
-          "contributions": 9,
-          "commits": 0,
+          "contributions": 24,
+          "commits": 1,
           "issues": 0,
-          "pullRequests": 0,
-          "reviews": 0,
-          "restrictedContributions": 9
+          "pullRequests": 1,
+          "reviews": 1,
+          "restrictedContributions": 21
         }
       },
       "scores": {
-        "overall": 83.89,
-        "activity": 79.37,
+        "overall": 83.85,
+        "activity": 79.4,
         "impact": 91.58,
-        "community": 82.73,
-        "collaboration": 85.8
+        "community": 82.72,
+        "collaboration": 85.46
       },
       "rank": 6
     },
@@ -600,18 +600,18 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 3149,
-        "contributions365d": 7576,
-        "commits365d": 4588,
-        "issues365d": 72,
+        "followers": 3150,
+        "contributions365d": 7587,
+        "commits365d": 4594,
+        "issues365d": 76,
         "pullRequests365d": 24,
         "reviews365d": 8,
-        "restrictedContributions365d": 2865,
+        "restrictedContributions365d": 2866,
         "publicRepositories": 165,
         "repositoriesSampled": 100,
         "repoStatsTruncated": true,
         "starsReceived": 3573,
-        "forksReceived": 1290,
+        "forksReceived": 1293,
         "archivedRepositoriesSampled": 0
       },
       "metricsByYear": {
@@ -648,20 +648,20 @@
           "restrictedContributions": 2860
         },
         "2027": {
-          "contributions": 21,
-          "commits": 16,
-          "issues": 0,
+          "contributions": 74,
+          "commits": 64,
+          "issues": 4,
           "pullRequests": 0,
           "reviews": 0,
-          "restrictedContributions": 5
+          "restrictedContributions": 6
         }
       },
       "scores": {
-        "overall": 82.38,
-        "activity": 92.43,
-        "impact": 81.56,
-        "community": 84.93,
-        "collaboration": 51.05
+        "overall": 82.39,
+        "activity": 92.41,
+        "impact": 81.57,
+        "community": 84.94,
+        "collaboration": 51.17
       },
       "rank": 7
     },
@@ -684,7 +684,7 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 6661,
+        "followers": 6662,
         "contributions365d": 1124,
         "commits365d": 253,
         "issues365d": 14,
@@ -694,7 +694,7 @@
         "publicRepositories": 54,
         "repositoriesSampled": 54,
         "repoStatsTruncated": false,
-        "starsReceived": 27056,
+        "starsReceived": 27058,
         "forksReceived": 6259,
         "archivedRepositoriesSampled": 34
       },
@@ -741,11 +741,11 @@
         }
       },
       "scores": {
-        "overall": 81.5,
-        "activity": 72.69,
+        "overall": 81.45,
+        "activity": 72.66,
         "impact": 98.95,
         "community": 92.83,
-        "collaboration": 67.5
+        "collaboration": 67.24
       },
       "rank": 8
     },
@@ -768,18 +768,18 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 3083,
-        "contributions365d": 6011,
-        "commits365d": 3302,
+        "followers": 3088,
+        "contributions365d": 6018,
+        "commits365d": 3308,
         "issues365d": 1,
         "pullRequests365d": 13,
         "reviews365d": 1,
-        "restrictedContributions365d": 2635,
+        "restrictedContributions365d": 2636,
         "publicRepositories": 831,
         "repositoriesSampled": 100,
         "repoStatsTruncated": true,
-        "starsReceived": 13550,
-        "forksReceived": 2124,
+        "starsReceived": 13569,
+        "forksReceived": 2123,
         "archivedRepositoriesSampled": 6
       },
       "metricsByYear": {
@@ -816,20 +816,20 @@
           "restrictedContributions": 2633
         },
         "2027": {
-          "contributions": 44,
-          "commits": 42,
+          "contributions": 84,
+          "commits": 81,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "restrictedContributions": 2
+          "restrictedContributions": 3
         }
       },
       "scores": {
-        "overall": 81.04,
-        "activity": 90.03,
-        "impact": 91.48,
-        "community": 84.71,
-        "collaboration": 32.99
+        "overall": 81.02,
+        "activity": 90.01,
+        "impact": 91.49,
+        "community": 84.73,
+        "collaboration": 32.86
       },
       "rank": 9
     },
@@ -852,12 +852,12 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 1982,
-        "contributions365d": 3428,
-        "commits365d": 1194,
+        "followers": 1983,
+        "contributions365d": 3430,
+        "commits365d": 1195,
         "issues365d": 240,
         "pullRequests365d": 637,
-        "reviews365d": 1323,
+        "reviews365d": 1324,
         "restrictedContributions365d": 0,
         "publicRepositories": 109,
         "repositoriesSampled": 100,
@@ -892,28 +892,28 @@
           "restrictedContributions": 0
         },
         "2026": {
-          "contributions": 3428,
-          "commits": 1194,
+          "contributions": 3429,
+          "commits": 1195,
           "issues": 240,
           "pullRequests": 637,
           "reviews": 1323,
           "restrictedContributions": 0
         },
         "2027": {
-          "contributions": 0,
+          "contributions": 1,
           "commits": 0,
           "issues": 0,
           "pullRequests": 0,
-          "reviews": 0,
+          "reviews": 1,
           "restrictedContributions": 0
         }
       },
       "scores": {
-        "overall": 80.02,
-        "activity": 84.22,
+        "overall": 79.96,
+        "activity": 84.2,
         "impact": 63.94,
-        "community": 80.05,
-        "collaboration": 94.19
+        "community": 80.06,
+        "collaboration": 93.83
       },
       "rank": 10
     },
@@ -938,10 +938,10 @@
       "metrics": {
         "followers": 2396,
         "contributions365d": 2171,
-        "commits365d": 1078,
+        "commits365d": 1077,
         "issues365d": 179,
         "pullRequests365d": 190,
-        "reviews365d": 313,
+        "reviews365d": 314,
         "restrictedContributions365d": 388,
         "publicRepositories": 155,
         "repositoriesSampled": 100,
@@ -984,20 +984,20 @@
           "restrictedContributions": 388
         },
         "2027": {
-          "contributions": 0,
+          "contributions": 1,
           "commits": 0,
           "issues": 0,
           "pullRequests": 0,
-          "reviews": 0,
+          "reviews": 1,
           "restrictedContributions": 0
         }
       },
       "scores": {
-        "overall": 79.28,
-        "activity": 79.5,
+        "overall": 79.22,
+        "activity": 79.47,
         "impact": 77.52,
         "community": 82.05,
-        "collaboration": 78.76
+        "collaboration": 78.48
       },
       "rank": 11
     },
@@ -1077,11 +1077,11 @@
         }
       },
       "scores": {
-        "overall": 78.31,
-        "activity": 83.44,
+        "overall": 78.27,
+        "activity": 83.41,
         "impact": 81.95,
         "community": 80.94,
-        "collaboration": 54.24
+        "collaboration": 54.03
       },
       "rank": 12
     },
@@ -1104,17 +1104,17 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 2002,
-        "contributions365d": 2525,
+        "followers": 2003,
+        "contributions365d": 2530,
         "commits365d": 131,
         "issues365d": 0,
         "pullRequests365d": 38,
         "reviews365d": 25,
-        "restrictedContributions365d": 2329,
+        "restrictedContributions365d": 2334,
         "publicRepositories": 84,
         "repositoriesSampled": 84,
         "repoStatsTruncated": false,
-        "starsReceived": 1911,
+        "starsReceived": 1912,
         "forksReceived": 204,
         "archivedRepositoriesSampled": 1
       },
@@ -1152,20 +1152,20 @@
           "restrictedContributions": 2323
         },
         "2027": {
-          "contributions": 6,
+          "contributions": 11,
           "commits": 0,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "restrictedContributions": 6
+          "restrictedContributions": 11
         }
       },
       "scores": {
-        "overall": 74.35,
-        "activity": 81.06,
+        "overall": 74.32,
+        "activity": 81.05,
         "impact": 72.44,
-        "community": 80.16,
-        "collaboration": 51.6
+        "community": 80.17,
+        "collaboration": 51.4
       },
       "rank": 13
     },
@@ -1198,7 +1198,7 @@
         "publicRepositories": 259,
         "repositoriesSampled": 100,
         "repoStatsTruncated": true,
-        "starsReceived": 10150,
+        "starsReceived": 10149,
         "forksReceived": 1616,
         "archivedRepositoriesSampled": 1
       },
@@ -1245,11 +1245,11 @@
         }
       },
       "scores": {
-        "overall": 71.82,
-        "activity": 61.35,
+        "overall": 71.78,
+        "activity": 61.33,
         "impact": 88.82,
         "community": 85.36,
-        "collaboration": 61.38
+        "collaboration": 61.14
       },
       "rank": 14
     },
@@ -1273,12 +1273,12 @@
       },
       "metrics": {
         "followers": 2683,
-        "contributions365d": 1388,
-        "commits365d": 58,
+        "contributions365d": 1327,
+        "commits365d": 56,
         "issues365d": 0,
         "pullRequests365d": 4,
         "reviews365d": 0,
-        "restrictedContributions365d": 1325,
+        "restrictedContributions365d": 1266,
         "publicRepositories": 78,
         "repositoriesSampled": 78,
         "repoStatsTruncated": false,
@@ -1329,11 +1329,11 @@
         }
       },
       "scores": {
-        "overall": 70.74,
-        "activity": 74.87,
+        "overall": 70.5,
+        "activity": 74.38,
         "impact": 86.73,
         "community": 83.25,
-        "collaboration": 19.15
+        "collaboration": 19.07
       },
       "rank": 15
     },
@@ -1357,10 +1357,10 @@
       },
       "metrics": {
         "followers": 1975,
-        "contributions365d": 608,
-        "commits365d": 355,
+        "contributions365d": 597,
+        "commits365d": 347,
         "issues365d": 118,
-        "pullRequests365d": 110,
+        "pullRequests365d": 107,
         "reviews365d": 7,
         "restrictedContributions365d": 0,
         "publicRepositories": 93,
@@ -1413,11 +1413,11 @@
         }
       },
       "scores": {
-        "overall": 69.95,
-        "activity": 66.34,
+        "overall": 69.79,
+        "activity": 66.13,
         "impact": 75.3,
         "community": 80.02,
-        "collaboration": 61.82
+        "collaboration": 61.38
       },
       "rank": 16
     },
@@ -1441,12 +1441,12 @@
       },
       "metrics": {
         "followers": 2030,
-        "contributions365d": 1846,
-        "commits365d": 213,
-        "issues365d": 63,
+        "contributions365d": 1839,
+        "commits365d": 212,
+        "issues365d": 59,
         "pullRequests365d": 10,
         "reviews365d": 0,
-        "restrictedContributions365d": 1547,
+        "restrictedContributions365d": 1545,
         "publicRepositories": 155,
         "repositoriesSampled": 100,
         "repoStatsTruncated": true,
@@ -1497,11 +1497,11 @@
         }
       },
       "scores": {
-        "overall": 69.88,
-        "activity": 77.82,
+        "overall": 69.74,
+        "activity": 77.75,
         "impact": 64.51,
         "community": 80.31,
-        "collaboration": 44.61
+        "collaboration": 43.87
       },
       "rank": 17
     },
@@ -1535,7 +1535,7 @@
         "repositoriesSampled": 69,
         "repoStatsTruncated": false,
         "starsReceived": 19291,
-        "forksReceived": 1795,
+        "forksReceived": 1794,
         "archivedRepositoriesSampled": 2
       },
       "metricsByYear": {
@@ -1581,11 +1581,11 @@
         }
       },
       "scores": {
-        "overall": 68.99,
-        "activity": 59.49,
+        "overall": 68.96,
+        "activity": 59.46,
         "impact": 93.83,
         "community": 86.09,
-        "collaboration": 38.99
+        "collaboration": 38.84
       },
       "rank": 18
     },
@@ -1665,11 +1665,11 @@
         }
       },
       "scores": {
-        "overall": 67.42,
-        "activity": 55.52,
+        "overall": 67.38,
+        "activity": 55.5,
         "impact": 88.83,
         "community": 81.91,
-        "collaboration": 52.93
+        "collaboration": 52.72
       },
       "rank": 19
     },
@@ -1692,13 +1692,13 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 3669,
-        "contributions365d": 2684,
+        "followers": 3672,
+        "contributions365d": 2685,
         "commits365d": 283,
         "issues365d": 0,
         "pullRequests365d": 12,
         "reviews365d": 0,
-        "restrictedContributions365d": 2354,
+        "restrictedContributions365d": 2355,
         "publicRepositories": 34,
         "repositoriesSampled": 34,
         "repoStatsTruncated": false,
@@ -1740,20 +1740,20 @@
           "restrictedContributions": 2354
         },
         "2027": {
-          "contributions": 0,
+          "contributions": 1,
           "commits": 0,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "restrictedContributions": 0
+          "restrictedContributions": 1
         }
       },
       "scores": {
-        "overall": 67.3,
-        "activity": 81.69,
+        "overall": 67.27,
+        "activity": 81.66,
         "impact": 51.91,
         "community": 86.55,
-        "collaboration": 30.52
+        "collaboration": 30.4
       },
       "rank": 20
     },
@@ -1786,7 +1786,7 @@
         "publicRepositories": 446,
         "repositoriesSampled": 100,
         "repoStatsTruncated": true,
-        "starsReceived": 24975,
+        "starsReceived": 24974,
         "forksReceived": 3167,
         "archivedRepositoriesSampled": 1
       },
@@ -1833,8 +1833,8 @@
         }
       },
       "scores": {
-        "overall": 62.8,
-        "activity": 56.53,
+        "overall": 62.79,
+        "activity": 56.51,
         "impact": 96.76,
         "community": 87.77,
         "collaboration": 0
@@ -1870,8 +1870,8 @@
         "publicRepositories": 165,
         "repositoriesSampled": 100,
         "repoStatsTruncated": true,
-        "starsReceived": 10339,
-        "forksReceived": 2034,
+        "starsReceived": 10338,
+        "forksReceived": 2032,
         "archivedRepositoriesSampled": 0
       },
       "metricsByYear": {
@@ -1917,11 +1917,11 @@
         }
       },
       "scores": {
-        "overall": 60.3,
-        "activity": 50.04,
+        "overall": 60.28,
+        "activity": 50.02,
         "impact": 89.51,
         "community": 86.22,
-        "collaboration": 16.49
+        "collaboration": 16.43
       },
       "rank": 22
     },
@@ -1944,7 +1944,7 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 3137,
+        "followers": 3138,
         "contributions365d": 242,
         "commits365d": 13,
         "issues365d": 0,
@@ -2001,11 +2001,11 @@
         }
       },
       "scores": {
-        "overall": 59.1,
-        "activity": 56.84,
+        "overall": 59.08,
+        "activity": 56.81,
         "impact": 75.3,
-        "community": 84.89,
-        "collaboration": 13.07
+        "community": 84.9,
+        "collaboration": 13.02
       },
       "rank": 23
     },
@@ -2028,13 +2028,13 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 2265,
-        "contributions365d": 374,
+        "followers": 2268,
+        "contributions365d": 375,
         "commits365d": 187,
         "issues365d": 0,
         "pullRequests365d": 0,
         "reviews365d": 0,
-        "restrictedContributions365d": 187,
+        "restrictedContributions365d": 188,
         "publicRepositories": 11,
         "repositoriesSampled": 11,
         "repoStatsTruncated": false,
@@ -2076,19 +2076,19 @@
           "restrictedContributions": 187
         },
         "2027": {
-          "contributions": 0,
+          "contributions": 1,
           "commits": 0,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "restrictedContributions": 0
+          "restrictedContributions": 1
         }
       },
       "scores": {
         "overall": 58.82,
-        "activity": 61.32,
+        "activity": 61.33,
         "impact": 76.01,
-        "community": 81.46,
+        "community": 81.47,
         "collaboration": 0
       },
       "rank": 24
@@ -2112,7 +2112,7 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 13146,
+        "followers": 13147,
         "contributions365d": 53,
         "commits365d": 43,
         "issues365d": 0,
@@ -2123,7 +2123,7 @@
         "repositoriesSampled": 100,
         "repoStatsTruncated": true,
         "starsReceived": 10973,
-        "forksReceived": 7983,
+        "forksReceived": 7982,
         "archivedRepositoriesSampled": 0
       },
       "metricsByYear": {
@@ -2170,7 +2170,7 @@
       },
       "scores": {
         "overall": 57.41,
-        "activity": 41.27,
+        "activity": 41.26,
         "impact": 95.36,
         "community": 100,
         "collaboration": 0
@@ -2196,7 +2196,7 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 13140,
+        "followers": 13138,
         "contributions365d": 10,
         "commits365d": 8,
         "issues365d": 0,
@@ -2207,7 +2207,7 @@
         "repositoriesSampled": 38,
         "repoStatsTruncated": false,
         "starsReceived": 18208,
-        "forksReceived": 2708,
+        "forksReceived": 2707,
         "archivedRepositoriesSampled": 0
       },
       "metricsByYear": {
@@ -2253,11 +2253,11 @@
         }
       },
       "scores": {
-        "overall": 51.93,
-        "activity": 24.81,
+        "overall": 51.92,
+        "activity": 24.8,
         "impact": 94.13,
-        "community": 100,
-        "collaboration": 14.9
+        "community": 99.99,
+        "collaboration": 14.85
       },
       "rank": 26
     },
@@ -2280,7 +2280,7 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 3470,
+        "followers": 3473,
         "contributions365d": 3,
         "commits365d": 3,
         "issues365d": 0,
@@ -2290,8 +2290,8 @@
         "publicRepositories": 19,
         "repositoriesSampled": 19,
         "repoStatsTruncated": false,
-        "starsReceived": 4923,
-        "forksReceived": 777,
+        "starsReceived": 4926,
+        "forksReceived": 778,
         "archivedRepositoriesSampled": 0
       },
       "metricsByYear": {
@@ -2340,7 +2340,7 @@
         "overall": 39.86,
         "activity": 14.34,
         "impact": 82.04,
-        "community": 85.96,
+        "community": 85.97,
         "collaboration": 0
       },
       "rank": 27
@@ -2364,7 +2364,7 @@
         "reason": "explicit-country"
       },
       "metrics": {
-        "followers": 9046,
+        "followers": 9047,
         "contributions365d": 0,
         "commits365d": 0,
         "issues365d": 0,
@@ -2458,7 +2458,7 @@
         "publicRepositories": 15,
         "repositoriesSampled": 15,
         "repoStatsTruncated": false,
-        "starsReceived": 12975,
+        "starsReceived": 12973,
         "forksReceived": 2116,
         "archivedRepositoriesSampled": 0
       },
